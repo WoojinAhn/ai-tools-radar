@@ -1,7 +1,1435 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T06:50:38.365Z",
+  "generated_at": "2026-12-08T10:11:21.093Z",
   "entries": [
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "dynamics-365-sales",
+      "name": "Microsoft Dynamics 365 Sales",
+      "description": "Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Microsoft Dynamics 365 Sales",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "parloa",
+      "name": "Parloa",
+      "description": "Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Parloa",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "third-party",
+      "id": "rootly",
+      "name": "Rootly",
+      "description": "Rootly incident response for Cursor with MCP, commands, agents, rules, and skills for incidents, on-call, status updates, retrospectives, and deploy safety",
+      "source_url": "https://github.com/Rootly-AI-Labs/rootly-cursor-plugin",
+      "metadata": {
+        "extra": {
+          "displayName": "Rootly",
+          "tags": [],
+          "stars": 0
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "whatsable",
+      "name": "Whatsable",
+      "description": "Send WhatsApp messages and templates, manage chats, contacts, broadcasts, and AI agents, and read analytics with Whatsable.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Whatsable",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "takeprofit",
+      "name": "TakeProfit",
+      "description": "Write and validate Indie indicator scripts, manage alerts and watchlists, and run strategy backtests on TakeProfit (Charting.com).",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "TakeProfit",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "smartlead",
+      "name": "Smartlead",
+      "description": "Manage Smartlead cold email campaigns, leads, mailboxes, inbox replies, and analytics.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Smartlead",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "reap",
+      "name": "reap",
+      "description": "Turn long videos into short clips with captions, reframing, and dubbing, then schedule or publish them with reap.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "reap",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "reachkit",
+      "name": "Reachkit",
+      "description": "Find B2B leads with verified emails, write sequences, launch and track cold email campaigns, and answer replies with Reachkit.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Reachkit",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "raygun",
+      "name": "Raygun",
+      "description": "Investigate errors, traces, and slow pages in Raygun, tie them to deployments, and look at customer sessions.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Raygun",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "pylon",
+      "name": "Pylon",
+      "description": "Work with issues, accounts, contacts, knowledge base articles, and tasks in Pylon.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Pylon",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "premierecopilot",
+      "name": "PremiereCopilot",
+      "description": "Edit your open Premiere Pro or DaVinci Resolve timeline: cuts, captions, reframing, effects, titles, rough cuts, and viral clips.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "PremiereCopilot",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "planoly",
+      "name": "Planoly",
+      "description": "Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Planoly",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "parcellab",
+      "name": "parcelLab",
+      "description": "Configure parcelLab journeys, tracking pages, returns portals, and campaigns, look into orders, and query delivery analytics.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "parcelLab",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "officina",
+      "name": "officina.it",
+      "description": "Read your officina.it workshop data: customers, vehicles, worksheets, quotes, invoices, and the calendar. Read-only.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "officina.it",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "loot",
+      "name": "Loot",
+      "description": "See your Loot line of credit: available credit, upcoming payments, and recent activity. Read-only.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Loot",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "leadpages",
+      "name": "Leadpages",
+      "description": "Create, edit, and publish Leadpages landing pages, sites, blogs, and ad campaigns.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Leadpages",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "getimg",
+      "name": "getimg.ai",
+      "description": "Generate and edit images, video, music, speech, and sound effects with your getimg.ai account.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "getimg.ai",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "cobl",
+      "name": "Cobl",
+      "description": "Answer RFPs from your past bids, get deal and account context, prepare proposals and follow-ups, and keep the CRM current with Cobl.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Cobl",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "buildy",
+      "name": "Buildy",
+      "description": "Create, edit, preview, and publish websites, web apps, online stores, and sales funnels with Buildy.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Buildy",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "bilance",
+      "name": "Bilance",
+      "description": "Ask about your Bilance spending, budgets, recurring payments, and net worth, and tidy up your records. Never moves money.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Bilance",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "beacons",
+      "name": "Beacons",
+      "description": "Work with your Beacons creator account: link in bio, store, media kit, email, affiliate links, analytics, and brand deals.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Beacons",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "apogee",
+      "name": "Apogee",
+      "description": "Bulk-launch, manage, and analyze ads across many Meta, TikTok, and Snapchat ad accounts with Apogee.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Apogee",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "anydo",
+      "name": "Any.do",
+      "description": "Find and create Any.do tasks, lists, and boards, set reminders, and check your connected calendars.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Any.do",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "acquisity",
+      "name": "Acquisity",
+      "description": "Run Acquisity cold email campaigns, the AI SDR inbox, lead search, and CRM.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Acquisity",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "third-party",
+      "id": "chili-piper-skills",
+      "name": "chili-piper-skills",
+      "description": "Qualify, route, and schedule inbound leads. Meeting diagnostics, routing audits, availability checks, and user onboarding and offboarding.",
+      "source_url": "https://github.com/Chili-Piper/mcp-assets",
+      "metadata": {
+        "extra": {
+          "displayName": "chili-piper-skills",
+          "tags": [],
+          "stars": 9
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "third-party",
+      "id": "paper",
+      "name": "Paper",
+      "description": "Paper's hosted MCP server, for Grok Bot, cloud agents, and Cursor without Paper Desktop. If you have Paper Desktop installed, use the Paper Desktop plugin instead: it is faster and works on the file you have open.",
+      "source_url": "https://github.com/paper-design/agent-plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Paper",
+          "tags": [],
+          "stars": 39
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "relay",
+      "name": "Relay Financial",
+      "description": "Read your Relay business banking accounts, balances, transactions, cards, bank statements, contacts, catalog items, and invoices.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Relay Financial",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "third-party",
+      "id": "apiiro",
+      "name": "Apiiro Guardian",
+      "description": "Apiiro security skills and commands. Prevention hooks are a separate opt-in plugin — install `apiiro-prevention`.",
+      "source_url": "https://github.com/apiiro/marketplace",
+      "metadata": {
+        "extra": {
+          "displayName": "Apiiro Guardian",
+          "tags": [],
+          "stars": 3
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "zarla",
+      "name": "Zarla",
+      "description": "Build, edit, design, preview, and publish websites hosted by Zarla, from page blocks and SEO to logos and photos.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Zarla",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "windsor-ai",
+      "name": "Windsor.ai",
+      "description": "Query data from Google, Meta, TikTok, LinkedIn, and Microsoft ads, GA4, CRMs, and 350+ sources, run confirmed ad and social changes, and schedule exports with Windsor.ai.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Windsor.ai",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "tomba",
+      "name": "Tomba",
+      "description": "Find, verify, and enrich B2B email contacts, look up phone numbers and company data, and manage leads and credits with Tomba.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Tomba",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "tolstoy",
+      "name": "Tolstoy",
+      "description": "Search products and media, upload and analyze media, run the Tolstoy Agent to create images and videos or work in connected platforms, and read store analytics in Tolstoy.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Tolstoy",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "the-drive-ai",
+      "name": "The Drive AI",
+      "description": "Find, read, and reorganize files across Google Drive, OneDrive, SharePoint, and Dropbox with undoable changesets, and share, request, and sign files in The Drive AI.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "The Drive AI",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "templated",
+      "name": "Templated",
+      "description": "Render images, PDFs, and MP4 videos from Templated templates, and manage templates, folders, uploads, and fonts.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Templated",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "taskade",
+      "name": "Taskade",
+      "description": "Manage projects, tasks, AI agents, and automations, edit and build Taskade Genesis apps, and copy App Kits in Taskade.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Taskade",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "tactiq",
+      "name": "Tactiq",
+      "description": "Search your Tactiq meetings and read their details, summaries, action items, AI artifacts, transcripts, and transcript excerpts.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Tactiq",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "submagic",
+      "name": "Submagic",
+      "description": "Caption and edit videos with Iris, cut YouTube videos into short clips, publish to social accounts, and read post performance with Submagic.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Submagic",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "subbly",
+      "name": "Subbly",
+      "description": "Manage products, bundles, subscriptions, customers, orders, invoices, coupons, inventory, and webhooks in your Subbly store.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Subbly",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "stack-overflow",
+      "name": "Stack Overflow",
+      "description": "Search your company's Stack Overflow Internal knowledge base and read the full answers, with links back to each source.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Stack Overflow",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "signal-house",
+      "name": "Signal House",
+      "description": "Send and track SMS and MMS, buy and release phone numbers, register and appeal 10DLC brands and campaigns, and check wallet spend in Signal House.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Signal House",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "shortsintel",
+      "name": "ShortsIntel",
+      "description": "Research short-form video niches, look up videos, creators, hashtags, and sounds, search Meta and TikTok ad libraries, and track what changes with ShortsIntel.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "ShortsIntel",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "shipbook",
+      "name": "Shipbook",
+      "description": "Search app logs, read Loglytics classified errors and fired alerts, and check daily stats and release health in Shipbook.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Shipbook",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "rocketreach",
+      "name": "RocketReach",
+      "description": "Search people and companies with buyer signals, look up verified emails and phone numbers, enrich companies, and verify email addresses with RocketReach.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "RocketReach",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "redirhub",
+      "name": "RedirHub",
+      "description": "Create redirects, branded short links, QR codes, and site migrations, connect domains and check DNS, and read click stats and access logs with RedirHub.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "RedirHub",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "raindrop",
+      "name": "Raindrop.io",
+      "description": "Search, save, and organize bookmarks, collections, tags, and highlights, and find misplaced, mistagged, duplicate, or broken bookmarks in Raindrop.io.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Raindrop.io",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "quantum-metric",
+      "name": "Quantum Metric",
+      "description": "Run analytics queries, funnels, and dashboard cards, analyze drop-off, and summarize sessions and replays in Quantum Metric.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Quantum Metric",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "process-street",
+      "name": "Process Street",
+      "description": "Start and manage workflow runs, assign and update tasks, fill in form fields, record approvals, and edit data set records in Process Street.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Process Street",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "pollo",
+      "name": "Pollo AI",
+      "description": "Generate and edit images, video, speech, and music with many models, estimate credits, transcribe and translate video, and assemble cuts in Pollo AI.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Pollo AI",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "plivo",
+      "name": "Plivo",
+      "description": "Send SMS, make calls, buy and manage phone numbers, diagnose failed calls and messages, and call any Plivo API operation with Plivo.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Plivo",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "pixverse",
+      "name": "PixVerse",
+      "description": "Generate and edit videos and images, create speech and music, use templates and effects, and finish footage with timeline edits in PixVerse.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "PixVerse",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "pinata",
+      "name": "Pinata",
+      "description": "Upload files to public or private IPFS, organize them into groups, create gateway links, pin by CID, and vectorize files with Pinata.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Pinata",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "phrase",
+      "name": "Phrase",
+      "description": "Read, search, and update Phrase Strings, TMS, Language AI, Quality Evaluator, style guides, and Connectors data, and look up Phrase guides and knowledge base articles in Phrase.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Phrase",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "phare",
+      "name": "Phare",
+      "description": "Check and manage uptime monitors, heartbeats, incidents, maintenance windows, status pages, and alert rules in Phare.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Phare",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "paperform",
+      "name": "Paperform",
+      "description": "Build and publish forms that take payments and bookings, summarize submissions, build and test Stepper workflows, and send Papersign documents in Paperform.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Paperform",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "paidsync",
+      "name": "PaidSync.ai",
+      "description": "Connect ad accounts, run audits, read performance and wasted spend, and build or change campaigns across Google, Meta, LinkedIn, TikTok, Microsoft, and other platforms with PaidSync.ai.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "PaidSync.ai",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "oobit",
+      "name": "Oobit",
+      "description": "Pay online with single-use Oobit virtual cards: check your balance and confirm each purchase in chat before a card is issued.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Oobit",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "mailslurp",
+      "name": "MailSlurp",
+      "description": "Render emails on real clients, run inbox placement tests, manage sending connections and sender warmup, and look up API references with MailSlurp.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "MailSlurp",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "magic-hour",
+      "name": "Magic Hour",
+      "description": "Generate and edit images and video, including face swap, lip sync, talking photos, and translation, and create music and speech with Magic Hour.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Magic Hour",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "linqsender",
+      "name": "LinqSender",
+      "description": "Check LinkedIn campaign status and skipped actions, read results and replies, manage people and the do-not-contact list, and prepare campaigns in LinqSender.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "LinqSender",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "leadspicker",
+      "name": "Leadspicker",
+      "description": "Search and count B2B companies and people, import them into private prospect lists, and create draft outreach sequences in Leadspicker, without sending anything.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Leadspicker",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "keboola",
+      "name": "Keboola",
+      "description": "Explore and query project data, build and run SQL transformations and flows, debug jobs, and manage Data Streams, data apps, and semantic models in Keboola.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Keboola",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "jepto",
+      "name": "Jepto",
+      "description": "Query live ads, analytics, and search data for your clients, track KPIs and budgets, pause or enable Google Ads campaigns, and build reports in Jepto.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Jepto",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "italic",
+      "name": "Italic",
+      "description": "Search, recap, save, and edit your voice notes, manage settings and workflows, and approve or discard the drafts your workflows prepared in Italic.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Italic",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "ipinfo",
+      "name": "IPinfo",
+      "description": "Look up IP address data, geolocation, and network ownership, detect VPNs, proxies, Tor, and residential proxies, and check your quota with IPinfo.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "IPinfo",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "insertchat",
+      "name": "InsertChat",
+      "description": "Triage the calls and chats your AI receptionist and chatbot handled, draft replies, look up leads, read reports, and add knowledge pages in InsertChat.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "InsertChat",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "grain",
+      "name": "Grain",
+      "description": "Search meetings, notes, action items, and transcripts, pull company dossiers, deals, and coaching feedback, and create clips and stories in Grain.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Grain",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "gleap",
+      "name": "Gleap",
+      "description": "Triage tickets and reply to customers, manage contacts and CRM pipelines, write help center articles, and run surveys, emails, and outbound messages in Gleap.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Gleap",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "formaloo",
+      "name": "Formaloo",
+      "description": "Build forms with fields, logic, and themes, work with submissions, build apps and dashboards, and set up integrations in Formaloo.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Formaloo",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "fish-audio",
+      "name": "Fish Audio",
+      "description": "Generate speech, clone and design voices, transcribe audio, make sound effects, images, and video, and build Story Studio audiobooks and podcasts with Fish Audio.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Fish Audio",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "fair-value-calculator",
+      "name": "Fair Value Calculator",
+      "description": "Look up fair value, quality scores, and buy rules for 40,000+ stocks, compare and screen them, check your portfolio and market valuation, and manage a watchlist.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Fair Value Calculator",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "facturadirecta",
+      "name": "FacturaDirecta",
+      "description": "Find invoices and expenses, create draft invoices and estimates, record payments, reconcile bank transactions, and read payroll, tax forms, and reports in FacturaDirecta.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "FacturaDirecta",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "evaboot",
+      "name": "Evaboot",
+      "description": "Build Sales Navigator searches from a prompt, export leads and lists, find and verify emails, schedule recurring exports, and push leads to your CRM with Evaboot.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Evaboot",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "emailit",
+      "name": "Emailit",
+      "description": "Send transactional email, verify domains and DMARC, manage contacts, audiences, and segments, and run campaigns, automations, forms, and webhooks in Emailit.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Emailit",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "easypdf",
+      "name": "easyPDF",
+      "description": "Edit PDF text with original fonts, compress, merge, split, rotate, protect, watermark, translate, and convert PDFs to Word, Excel, or PowerPoint with easyPDF.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "easyPDF",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "deliverect",
+      "name": "Deliverect",
+      "description": "Read orders, sales and billing reports, stores and opening hours, menus and schedules, and operational issues such as paused channels and failed orders in Deliverect.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Deliverect",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "dealmachine",
+      "name": "DealMachine",
+      "description": "Search and export US properties, find owners and comparable sales, look up people, and enrich properties and contacts by address, APN, phone, email, or name with DealMachine.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "DealMachine",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "dadan",
+      "name": "Dadan",
+      "description": "Search, edit, transcribe, translate, and share videos, generate meeting notes, track viewer analytics, and manage playlists, folders, and recording requests in Dadan.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Dadan",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "creative-claw",
+      "name": "Creative Claw",
+      "description": "Generate and edit images, videos, and speech, edit media, manage brand themes, Characters, assets, and multi-shot films, and track credits with Creative Claw.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Creative Claw",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "convirza",
+      "name": "Convirza",
+      "description": "Report on calls and attribution, score agents, provision and route tracking numbers, send SMS broadcasts, and manage webhooks, users, and AI voice agents in Convirza.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Convirza",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "contextqa",
+      "name": "ContextQA",
+      "description": "Write, generate, and run browser, mobile, and API tests, investigate failures, analyze pull request impact, and reproduce bugs with ContextQA.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "ContextQA",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "canny",
+      "name": "Canny",
+      "description": "Search, create, and organize ideas and insights, see the revenue behind each request, manage companies, users, and the public portal, and write changelog entries in Canny.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Canny",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "buzzfy",
+      "name": "Buzzfy",
+      "description": "Read Instagram stats, comments, and DMs, research what goes viral in your niche, and publish, schedule, and reply after you approve, with Buzzfy.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Buzzfy",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "axiom",
+      "name": "Axiom",
+      "description": "Query logs, traces, and metrics, explore service maps, and create and manage dashboards, monitors, and notifiers in Axiom.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Axiom",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "assemblyai",
+      "name": "AssemblyAI",
+      "description": "Transcribe audio and video, label speakers, translate and summarize transcripts, pull out action items, and redact PII with AssemblyAI.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "AssemblyAI",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "artificial-analysis",
+      "name": "Artificial Analysis",
+      "description": "Compare AI models and API providers on intelligence, price, speed, and latency, and rank image, video, speech, and music models with Artificial Analysis benchmarks.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Artificial Analysis",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "ambrook",
+      "name": "Ambrook",
+      "description": "Read profit and loss, balance sheets, transactions, invoices, bills, and attachments, export reports, and search help articles in Ambrook. Read-only.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Ambrook",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "alchemy",
+      "name": "Alchemy",
+      "description": "Read balances, prices, NFTs, transfers, and other on-chain data across 100+ chains, simulate and trace transactions, and manage apps and gas policies with Alchemy.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Alchemy",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "airtasker",
+      "name": "Airtasker",
+      "description": "Browse and post Airtasker tasks, review the offers on your tasks, hire a Tasker by accepting an offer, and look up user profiles.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Airtasker",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
+    {
+      "tool": "cursor",
+      "kind": "first-party",
+      "id": "adplug",
+      "name": "AdPlug",
+      "description": "Read Google, Meta, LinkedIn, and Microsoft Ads performance, research keywords and competitor ads, and preview and apply campaign changes with AdPlug.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "AdPlug",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-08T10:11:21.093Z",
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
+    },
     {
       "tool": "cursor",
       "kind": "first-party",
@@ -55,7 +1483,7 @@
       "kind": "first-party",
       "id": "seatgeek",
       "name": "SeatGeek",
-      "description": "Search SeatGeek for concerts, sports, and other live events, with dates, venues, and starting ticket prices.",
+      "description": "Search SeatGeek for concerts, sports, theater, and other live events, browse dates, venues, and starting prices, and see ticket listings by section and row.",
       "source_url": "https://github.com/cursor/plugins",
       "metadata": {
         "extra": {
@@ -64,7 +1492,7 @@
         }
       },
       "first_seen_at": "2026-12-06T06:21:59.638Z",
-      "last_updated_at": "2026-12-06T06:21:59.638Z"
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
     },
     {
       "tool": "cursor",
@@ -87,7 +1515,7 @@
       "kind": "first-party",
       "id": "newegg",
       "name": "Newegg",
-      "description": "Browse Newegg deals on computer hardware and electronics, with item names, images, and prices.",
+      "description": "Search Newegg products and deals on computer hardware and electronics, compare prices and ratings, and read product details before buying on newegg.com.",
       "source_url": "https://github.com/cursor/plugins",
       "metadata": {
         "extra": {
@@ -96,7 +1524,7 @@
         }
       },
       "first_seen_at": "2026-12-06T06:21:59.638Z",
-      "last_updated_at": "2026-12-06T06:21:59.638Z"
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
     },
     {
       "tool": "cursor",
@@ -119,7 +1547,7 @@
       "kind": "first-party",
       "id": "luxury-escapes",
       "name": "Luxury Escapes",
-      "description": "Search Luxury Escapes hotel offers by name, with guest ratings and links to the offer on Luxury Escapes.",
+      "description": "Search Luxury Escapes hotel offers, compare pricing, ratings, and included amenities, and get links to book each offer on Luxury Escapes.",
       "source_url": "https://github.com/cursor/plugins",
       "metadata": {
         "extra": {
@@ -128,14 +1556,14 @@
         }
       },
       "first_seen_at": "2026-12-06T06:21:59.638Z",
-      "last_updated_at": "2026-12-06T06:21:59.638Z"
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
     },
     {
       "tool": "cursor",
       "kind": "first-party",
       "id": "glassnode",
       "name": "Glassnode",
-      "description": "Look up the crypto assets Glassnode covers and its on-chain and market data for Bitcoin, Ethereum, and more.",
+      "description": "Look up the crypto assets and metrics Glassnode covers, read metric metadata, and fetch on-chain and market metrics for one or many assets.",
       "source_url": "https://github.com/cursor/plugins",
       "metadata": {
         "extra": {
@@ -144,14 +1572,14 @@
         }
       },
       "first_seen_at": "2026-12-06T06:21:59.638Z",
-      "last_updated_at": "2026-12-06T06:21:59.638Z"
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
     },
     {
       "tool": "cursor",
       "kind": "first-party",
       "id": "esky",
       "name": "eSky",
-      "description": "Get travel information from eSky, the online travel agency, such as the destination countries eSky covers.",
+      "description": "List eSky destination countries and search and compare flight-and-hotel holiday packages, with prices, hotel details, and booking links.",
       "source_url": "https://github.com/cursor/plugins",
       "metadata": {
         "extra": {
@@ -160,14 +1588,14 @@
         }
       },
       "first_seen_at": "2026-12-06T06:21:59.638Z",
-      "last_updated_at": "2026-12-06T06:21:59.638Z"
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
     },
     {
       "tool": "cursor",
       "kind": "first-party",
       "id": "dewa",
       "name": "DEWA",
-      "description": "Read the latest news from Dubai Electricity and Water Authority (DEWA).",
+      "description": "Check DEWA bill balances, browse DEWA services, find EV chargers and Customer Happiness Centers, get support options, and read news from Dubai Electricity and Water Authority.",
       "source_url": "https://github.com/cursor/plugins",
       "metadata": {
         "extra": {
@@ -176,14 +1604,14 @@
         }
       },
       "first_seen_at": "2026-12-06T06:21:59.638Z",
-      "last_updated_at": "2026-12-06T06:21:59.638Z"
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
     },
     {
       "tool": "cursor",
       "kind": "first-party",
       "id": "binance",
       "name": "Binance",
-      "description": "Read live Binance market data, such as futures price tickers.",
+      "description": "Read live Binance market data with no sign-in, including USDⓈ-M futures prices, price tickers, order books, candlesticks, and funding rates.",
       "source_url": "https://github.com/cursor/plugins",
       "metadata": {
         "extra": {
@@ -192,7 +1620,7 @@
         }
       },
       "first_seen_at": "2026-12-06T06:21:59.638Z",
-      "last_updated_at": "2026-12-06T06:21:59.638Z"
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
     },
     {
       "tool": "cursor",
@@ -319,7 +1747,7 @@
         "extra": {
           "displayName": "NVIDIA BioNeMo Agent Toolkit",
           "tags": [],
-          "stars": 4374
+          "stars": 4389
         }
       },
       "first_seen_at": "2026-12-04T00:11:19.694Z",
@@ -452,7 +1880,7 @@
         "extra": {
           "displayName": "NVIDIA DOCA",
           "tags": [],
-          "stars": 4374
+          "stars": 4389
         }
       },
       "first_seen_at": "2026-12-02T20:36:20.592Z",
@@ -502,7 +1930,7 @@
         "extra": {
           "displayName": "NVIDIA TAO",
           "tags": [],
-          "stars": 4374
+          "stars": 4389
         }
       },
       "first_seen_at": "2026-12-01T14:53:20.385Z",
@@ -519,7 +1947,7 @@
         "extra": {
           "displayName": "NVIDIA FLARE",
           "tags": [],
-          "stars": 4374
+          "stars": 4389
         }
       },
       "first_seen_at": "2026-12-01T14:53:20.385Z",
@@ -585,7 +2013,7 @@
         "extra": {
           "displayName": "AWS Continuum",
           "tags": [],
-          "stars": 3784
+          "stars": 3786
         }
       },
       "first_seen_at": "2026-11-26T07:19:28.136Z",
@@ -602,7 +2030,7 @@
         "extra": {
           "displayName": "AWS Context",
           "tags": [],
-          "stars": 3784
+          "stars": 3786
         }
       },
       "first_seen_at": "2026-11-26T07:19:28.136Z",
@@ -636,7 +2064,7 @@
         "extra": {
           "displayName": "AWS Startup Advisor",
           "tags": [],
-          "stars": 3784
+          "stars": 3786
         }
       },
       "first_seen_at": "2026-11-26T07:19:28.136Z",
@@ -653,7 +2081,7 @@
         "extra": {
           "displayName": "AWS Agents for DevSecOps",
           "tags": [],
-          "stars": 3784
+          "stars": 3786
         }
       },
       "first_seen_at": "2026-11-26T07:19:28.136Z",
@@ -1081,7 +2509,7 @@
         "extra": {
           "displayName": "Obsidian",
           "tags": [],
-          "stars": 56892
+          "stars": 57264
         }
       },
       "first_seen_at": "2026-11-18T06:24:30.517Z",
@@ -1179,7 +2607,7 @@
         "extra": {
           "displayName": "Expo",
           "tags": [],
-          "stars": 4330
+          "stars": 4348
         }
       },
       "first_seen_at": "2026-11-17T07:00:17.144Z",
@@ -1231,7 +2659,7 @@
         "extra": {
           "category": "development",
           "author_email": "ospo@sap.com",
-          "stars": 162
+          "stars": 163
         }
       },
       "first_seen_at": "2026-11-14T05:26:11.194Z",
@@ -2310,7 +3738,7 @@
         "extra": {
           "displayName": "Motion",
           "tags": [],
-          "stars": 162
+          "stars": 163
         }
       },
       "first_seen_at": "2026-10-13T05:55:46.011Z",
@@ -2327,7 +3755,7 @@
         "extra": {
           "displayName": "21st.dev",
           "tags": [],
-          "stars": 6878
+          "stars": 6903
         }
       },
       "first_seen_at": "2026-10-13T05:55:46.011Z",
@@ -2566,7 +3994,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 259
+          "stars": 260
         }
       },
       "first_seen_at": "2026-10-11T04:38:39.338Z",
@@ -2585,7 +4013,7 @@
           "tags": [
             "context7"
           ],
-          "stars": 66009
+          "stars": 66088
         }
       },
       "first_seen_at": "2026-10-10T04:52:10.341Z",
@@ -2721,7 +4149,7 @@
         "extra": {
           "displayName": "Impeccable",
           "tags": [],
-          "stars": 123165
+          "stars": 123813
         }
       },
       "first_seen_at": "2026-10-09T05:06:29.137Z",
@@ -3160,7 +4588,7 @@
         "extra": {
           "displayName": "Docker",
           "tags": [],
-          "stars": 674
+          "stars": 675
         }
       },
       "first_seen_at": "2026-10-02T04:36:09.028Z",
@@ -3346,7 +4774,7 @@
         "extra": {
           "displayName": "You.com",
           "tags": [],
-          "stars": 113
+          "stars": 112
         }
       },
       "first_seen_at": "2026-09-30T04:33:18.157Z",
@@ -3397,7 +4825,7 @@
         "extra": {
           "displayName": "Wispr Flow",
           "tags": [],
-          "stars": 4
+          "stars": 5
         }
       },
       "first_seen_at": "2026-09-29T04:47:28.389Z",
@@ -3701,7 +5129,7 @@
         "extra": {
           "displayName": "Refero",
           "tags": [],
-          "stars": 384
+          "stars": 387
         }
       },
       "first_seen_at": "2026-09-24T03:40:59.438Z",
@@ -4627,7 +6055,7 @@
         "extra": {
           "displayName": "Pascal",
           "tags": [],
-          "stars": 26041
+          "stars": 26074
         }
       },
       "first_seen_at": "2026-09-13T03:46:31.994Z",
@@ -4713,7 +6141,7 @@
         "extra": {
           "displayName": "Dart and Flutter",
           "tags": [],
-          "stars": 3235
+          "stars": 3236
         }
       },
       "first_seen_at": "2026-09-12T03:39:07.523Z",
@@ -5123,7 +6551,7 @@
         "extra": {
           "displayName": "postiz",
           "tags": [],
-          "stars": 609
+          "stars": 611
         }
       },
       "first_seen_at": "2026-09-06T03:29:05.969Z",
@@ -5140,7 +6568,7 @@
         "extra": {
           "displayName": "Antom",
           "tags": [],
-          "stars": 451
+          "stars": 450
         }
       },
       "first_seen_at": "2026-09-05T03:28:26.653Z",
@@ -6123,7 +7551,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 709
+          "stars": 717
         }
       },
       "first_seen_at": "2026-08-25T01:19:50.171Z",
@@ -6174,7 +7602,7 @@
         "extra": {
           "displayName": "Treg",
           "tags": [],
-          "stars": 10467
+          "stars": 10531
         }
       },
       "first_seen_at": "2026-08-25T01:19:50.171Z",
@@ -6191,7 +7619,7 @@
         "extra": {
           "displayName": "Superdesign",
           "tags": [],
-          "stars": 1121
+          "stars": 1124
         }
       },
       "first_seen_at": "2026-08-25T01:19:50.171Z",
@@ -6242,7 +7670,7 @@
         "extra": {
           "displayName": "Chrome Devtools for Agents",
           "tags": [],
-          "stars": 61468
+          "stars": 61954
         }
       },
       "first_seen_at": "2026-08-25T01:19:50.171Z",
@@ -6480,7 +7908,7 @@
       "metadata": {
         "extra": {
           "category": "design",
-          "stars": 1121
+          "stars": 1124
         }
       },
       "first_seen_at": "2026-08-12T02:03:49.836Z",
@@ -6497,7 +7925,7 @@
         "extra": {
           "displayName": "here.now",
           "tags": [],
-          "stars": 56
+          "stars": 57
         }
       },
       "first_seen_at": "2026-08-12T02:03:49.836Z",
@@ -6565,7 +7993,7 @@
       "metadata": {
         "extra": {
           "category": "database",
-          "stars": 213
+          "stars": 214
         }
       },
       "first_seen_at": "2026-08-11T01:51:34.753Z",
@@ -6582,7 +8010,7 @@
         "extra": {
           "displayName": "MongoDB Atlas",
           "tags": [],
-          "stars": 213
+          "stars": 214
         }
       },
       "first_seen_at": "2026-08-11T01:51:34.753Z",
@@ -6681,7 +8109,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 1213
+          "stars": 1216
         }
       },
       "first_seen_at": "2026-08-08T01:45:10.492Z",
@@ -6832,7 +8260,7 @@
         "extra": {
           "displayName": "Link",
           "tags": [],
-          "stars": 934
+          "stars": 937
         }
       },
       "first_seen_at": "2026-08-08T01:45:10.492Z",
@@ -6965,7 +8393,7 @@
         "extra": {
           "displayName": "Meta Reality Labs",
           "tags": [],
-          "stars": 309
+          "stars": 311
         }
       },
       "first_seen_at": "2026-08-05T02:39:03.445Z",
@@ -6982,7 +8410,7 @@
         "extra": {
           "displayName": "Browser Use",
           "tags": [],
-          "stars": 36
+          "stars": 37
         }
       },
       "first_seen_at": "2026-08-05T02:39:03.445Z",
@@ -7234,7 +8662,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 341468
+          "stars": 342429
         }
       },
       "first_seen_at": "2026-07-28T02:39:54.208Z",
@@ -7305,7 +8733,7 @@
         "extra": {
           "displayName": "Nvidia Skills",
           "tags": [],
-          "stars": 4374
+          "stars": 4389
         }
       },
       "first_seen_at": "2026-07-24T02:48:10.841Z",
@@ -7339,7 +8767,7 @@
         "extra": {
           "displayName": "React Doctor",
           "tags": [],
-          "stars": 15286
+          "stars": 15289
         }
       },
       "first_seen_at": "2026-07-24T02:48:10.841Z",
@@ -7411,7 +8839,7 @@
       "metadata": {
         "extra": {
           "category": "automation",
-          "stars": 36
+          "stars": 37
         }
       },
       "first_seen_at": "2026-07-22T02:47:23.787Z",
@@ -7519,7 +8947,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 29468
+          "stars": 29674
         }
       },
       "first_seen_at": "2026-07-22T02:47:23.787Z",
@@ -7698,7 +9126,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 525
+          "stars": 528
         }
       },
       "first_seen_at": "2026-07-17T02:47:05.468Z",
@@ -7732,7 +9160,7 @@
         "extra": {
           "displayName": "AMD",
           "tags": [],
-          "stars": 525
+          "stars": 528
         }
       },
       "first_seen_at": "2026-07-17T02:47:05.468Z",
@@ -7749,7 +9177,7 @@
         "extra": {
           "displayName": "Mem0",
           "tags": [],
-          "stars": 70147
+          "stars": 70206
         }
       },
       "first_seen_at": "2026-07-17T02:47:05.468Z",
@@ -7768,7 +9196,7 @@
         "extra": {
           "category": "development",
           "author_email": "open-source@confident-ai.com",
-          "stars": 19934
+          "stars": 19963
         }
       },
       "first_seen_at": "2026-07-16T02:44:24.966Z",
@@ -7837,7 +9265,7 @@
       "source_url": "https://github.com/Automattic/claude-code-wordpress.com",
       "metadata": {
         "extra": {
-          "stars": 55
+          "stars": 56
         }
       },
       "first_seen_at": "2026-07-07T03:35:47.511Z",
@@ -8227,7 +9655,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 2108
+          "stars": 2117
         }
       },
       "first_seen_at": "2026-06-27T03:38:15.654Z",
@@ -8282,7 +9710,7 @@
         "extra": {
           "displayName": "Railway",
           "tags": [],
-          "stars": 347
+          "stars": 348
         }
       },
       "first_seen_at": "2026-06-26T03:55:41.099Z",
@@ -8353,7 +9781,7 @@
         "extra": {
           "displayName": "HyperFrames by HeyGen",
           "tags": [],
-          "stars": 96796
+          "stars": 97307
         }
       },
       "first_seen_at": "2026-06-24T03:47:49.278Z",
@@ -8371,7 +9799,7 @@
       "metadata": {
         "extra": {
           "category": "monitoring",
-          "stars": 353
+          "stars": 355
         }
       },
       "first_seen_at": "2026-06-23T03:45:06.690Z",
@@ -8389,7 +9817,7 @@
       "metadata": {
         "extra": {
           "category": "learning",
-          "stars": 2
+          "stars": 3
         }
       },
       "first_seen_at": "2026-06-20T03:54:32.974Z",
@@ -8458,7 +9886,7 @@
         "extra": {
           "displayName": "Kraken",
           "tags": [],
-          "stars": 863
+          "stars": 884
         }
       },
       "first_seen_at": "2026-06-19T04:40:39.261Z",
@@ -8588,17 +10016,17 @@
       "kind": "third-party",
       "id": "aws-data-analytics",
       "name": "AWS Data Analytics",
-      "description": "$50",
+      "description": "$4f",
       "source_url": "https://github.com/aws/agent-toolkit-for-aws",
       "metadata": {
         "extra": {
           "displayName": "AWS Data Analytics",
           "tags": [],
-          "stars": 3784
+          "stars": 3786
         }
       },
       "first_seen_at": "2026-06-19T04:40:39.261Z",
-      "last_updated_at": "2026-12-07T06:50:38.365Z"
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
     },
     {
       "tool": "cursor",
@@ -8611,7 +10039,7 @@
         "extra": {
           "displayName": "AWS Core",
           "tags": [],
-          "stars": 3784
+          "stars": 3786
         }
       },
       "first_seen_at": "2026-06-19T04:40:39.261Z",
@@ -8628,7 +10056,7 @@
         "extra": {
           "displayName": "AWS Agents",
           "tags": [],
-          "stars": 3784
+          "stars": 3786
         }
       },
       "first_seen_at": "2026-06-19T04:40:39.261Z",
@@ -8680,7 +10108,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3784
+          "stars": 3786
         }
       },
       "first_seen_at": "2026-06-18T04:11:41.692Z",
@@ -8698,7 +10126,7 @@
       "metadata": {
         "extra": {
           "category": "migration",
-          "stars": 959
+          "stars": 961
         }
       },
       "first_seen_at": "2026-06-18T04:11:41.692Z",
@@ -8734,7 +10162,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 442
+          "stars": 440
         }
       },
       "first_seen_at": "2026-06-18T04:11:41.692Z",
@@ -8877,7 +10305,7 @@
       "metadata": {
         "extra": {
           "category": "monitoring",
-          "stars": 32
+          "stars": 34
         }
       },
       "first_seen_at": "2026-06-13T03:59:26.751Z",
@@ -8962,7 +10390,7 @@
         "extra": {
           "displayName": "Monday.com",
           "tags": [],
-          "stars": 442
+          "stars": 440
         }
       },
       "first_seen_at": "2026-06-10T03:56:43.646Z",
@@ -8979,7 +10407,7 @@
         "extra": {
           "displayName": "Adobe Developer App Builder",
           "tags": [],
-          "stars": 346
+          "stars": 347
         }
       },
       "first_seen_at": "2026-06-10T03:56:43.646Z",
@@ -8996,7 +10424,7 @@
         "extra": {
           "displayName": "Netlify",
           "tags": [],
-          "stars": 60
+          "stars": 61
         }
       },
       "first_seen_at": "2026-06-10T03:56:43.646Z",
@@ -9299,7 +10727,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3784
+          "stars": 3786
         }
       },
       "first_seen_at": "2026-06-02T04:11:24.309Z",
@@ -9317,7 +10745,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 4374
+          "stars": 4389
         }
       },
       "first_seen_at": "2026-06-02T04:11:24.309Z",
@@ -9630,7 +11058,7 @@
       "metadata": {
         "extra": {
           "category": "database",
-          "stars": 582
+          "stars": 583
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -9648,7 +11076,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 424
+          "stars": 444
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -9774,7 +11202,7 @@
       "metadata": {
         "extra": {
           "category": "design",
-          "stars": 96796
+          "stars": 97307
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -9828,7 +11256,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3206
+          "stars": 3214
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -9846,7 +11274,7 @@
       "metadata": {
         "extra": {
           "category": "database",
-          "stars": 178
+          "stars": 179
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -10019,7 +11447,7 @@
         "extra": {
           "displayName": "Modern Web Guidance",
           "tags": [],
-          "stars": 29468
+          "stars": 29675
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -10036,7 +11464,7 @@
         "extra": {
           "displayName": "Higgsfield",
           "tags": [],
-          "stars": 37
+          "stars": 36
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -10248,7 +11676,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3784
+          "stars": 3786
         }
       },
       "first_seen_at": "2026-05-08T03:22:20.638Z",
@@ -10266,7 +11694,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3784
+          "stars": 3786
         }
       },
       "first_seen_at": "2026-05-08T03:22:20.638Z",
@@ -10284,7 +11712,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3784
+          "stars": 3786
         }
       },
       "first_seen_at": "2026-05-08T03:22:20.638Z",
@@ -10629,7 +12057,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 1213
+          "stars": 1216
         }
       },
       "first_seen_at": "2026-05-02T02:53:31.805Z",
@@ -10647,7 +12075,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 10555
+          "stars": 10574
         }
       },
       "first_seen_at": "2026-05-02T02:53:31.805Z",
@@ -10738,7 +12166,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 113
+          "stars": 112
         }
       },
       "first_seen_at": "2026-05-02T02:53:31.805Z",
@@ -10808,7 +12236,7 @@
       "metadata": {
         "extra": {
           "category": "design",
-          "stars": 346
+          "stars": 347
         }
       },
       "first_seen_at": "2026-04-29T03:26:33.436Z",
@@ -11001,7 +12429,7 @@
       "metadata": {
         "extra": {
           "category": "monitoring",
-          "stars": 163
+          "stars": 164
         }
       },
       "first_seen_at": "2026-04-28T03:27:58.245Z",
@@ -11125,7 +12553,7 @@
       "metadata": {
         "extra": {
           "category": "deployment",
-          "stars": 1696
+          "stars": 1700
         }
       },
       "first_seen_at": "2026-04-24T02:51:10.331Z",
@@ -11161,7 +12589,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 5307
+          "stars": 5311
         }
       },
       "first_seen_at": "2026-04-24T02:51:10.331Z",
@@ -11179,7 +12607,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 586
+          "stars": 590
         }
       },
       "first_seen_at": "2026-04-24T02:51:10.331Z",
@@ -11305,7 +12733,7 @@
           "tags": [
             "gsap"
           ],
-          "stars": 19627
+          "stars": 19677
         }
       },
       "first_seen_at": "2026-04-23T02:49:50.987Z",
@@ -11323,7 +12751,7 @@
       "metadata": {
         "extra": {
           "category": "monitoring",
-          "stars": 22
+          "stars": 23
         }
       },
       "first_seen_at": "2026-04-22T02:46:59.603Z",
@@ -11358,7 +12786,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 959
+          "stars": 961
         }
       },
       "first_seen_at": "2026-04-21T16:31:24.516Z",
@@ -11375,7 +12803,7 @@
       "metadata": {
         "extra": {
           "category": "database",
-          "stars": 959
+          "stars": 961
         }
       },
       "first_seen_at": "2026-04-21T16:31:24.516Z",
@@ -11446,7 +12874,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 959
+          "stars": 961
         }
       },
       "first_seen_at": "2026-04-21T16:31:24.516Z",
@@ -11463,7 +12891,7 @@
         "extra": {
           "displayName": "shadcn/ui",
           "tags": [],
-          "stars": 130116
+          "stars": 130225
         }
       },
       "first_seen_at": "2026-04-21T16:31:24.516Z",
@@ -11499,7 +12927,7 @@
         "extra": {
           "displayName": "Azure",
           "tags": [],
-          "stars": 1696
+          "stars": 1700
         }
       },
       "first_seen_at": "2026-04-21T16:31:24.516Z",
@@ -11587,7 +13015,7 @@
         "extra": {
           "displayName": "AWS SageMaker",
           "tags": [],
-          "stars": 959
+          "stars": 961
         }
       },
       "first_seen_at": "2026-04-15T16:27:50.478Z",
@@ -11604,7 +13032,7 @@
         "extra": {
           "displayName": "AWS Databases",
           "tags": [],
-          "stars": 959
+          "stars": 961
         }
       },
       "first_seen_at": "2026-04-15T16:27:50.478Z",
@@ -11720,23 +13148,6 @@
     {
       "tool": "cursor",
       "kind": "third-party",
-      "id": "paper-desktop",
-      "name": "Paper",
-      "description": "Design on a canvas that Cursor can read and write to — built on web standards.",
-      "source_url": "https://github.com/paper-design/agent-plugins",
-      "metadata": {
-        "extra": {
-          "displayName": "Paper",
-          "tags": [],
-          "stars": 39
-        }
-      },
-      "first_seen_at": "2026-04-15T02:44:23.401Z",
-      "last_updated_at": "2026-04-15T02:44:23.401Z"
-    },
-    {
-      "tool": "cursor",
-      "kind": "third-party",
       "id": "pinecone",
       "name": "Pinecone",
       "description": "Pinecone vector database integration for Cursor. Create and manage indexes, upsert data, and run semantic searches via the Pinecone MCP server. Build document Q\\u0026A assistants with citations, or get started fast with /pinecone-quickstart. Great for semantic search, RAG, and agentic AI apps.",
@@ -11800,7 +13211,7 @@
       "metadata": {
         "extra": {
           "category": "monitoring",
-          "stars": 50
+          "stars": 51
         }
       },
       "first_seen_at": "2026-04-11T02:30:29.084Z",
@@ -11834,7 +13245,7 @@
       "metadata": {
         "extra": {
           "category": "deployment",
-          "stars": 3609
+          "stars": 3611
         }
       },
       "first_seen_at": "2026-04-11T02:30:29.084Z",
@@ -11851,7 +13262,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 163
+          "stars": 164
         }
       },
       "first_seen_at": "2026-04-11T02:30:29.084Z",
@@ -11989,7 +13400,7 @@
       "metadata": {
         "extra": {
           "category": "location",
-          "stars": 959
+          "stars": 961
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -12055,7 +13466,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 1207
+          "stars": 1208
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -12072,7 +13483,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 6354
+          "stars": 6355
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -12089,7 +13500,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 959
+          "stars": 961
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -12122,7 +13533,7 @@
       "source_url": "https://github.com/brightdata/skills",
       "metadata": {
         "extra": {
-          "stars": 272
+          "stars": 273
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -12158,7 +13569,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 61468
+          "stars": 61953
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -12315,7 +13726,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 236
+          "stars": 238
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -12417,7 +13828,7 @@
       "metadata": {
         "extra": {
           "category": "deployment",
-          "stars": 959
+          "stars": 961
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -12467,7 +13878,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 4330
+          "stars": 4348
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -12549,7 +13960,7 @@
       "metadata": {
         "extra": {
           "category": "design",
-          "stars": 2483
+          "stars": 2493
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -12582,7 +13993,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 277
+          "stars": 279
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -12667,7 +14078,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 451
+          "stars": 450
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -12702,7 +14113,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 11481
+          "stars": 11484
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -12905,7 +14316,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 2034
+          "stars": 2037
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -12957,7 +14368,7 @@
       "metadata": {
         "extra": {
           "category": "database",
-          "stars": 213
+          "stars": 214
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -12991,7 +14402,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 60
+          "stars": 61
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -13023,7 +14434,7 @@
       "source_url": "https://github.com/Nimbleway/agent-skills",
       "metadata": {
         "extra": {
-          "stars": 77
+          "stars": 78
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -13040,7 +14451,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 517
+          "stars": 518
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -13193,7 +14604,7 @@
       "source_url": "https://github.com/gitroomhq/postiz-agent",
       "metadata": {
         "extra": {
-          "stars": 609
+          "stars": 611
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -13278,7 +14689,7 @@
       "metadata": {
         "extra": {
           "category": "deployment",
-          "stars": 347
+          "stars": 348
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -13329,7 +14740,7 @@
       "source_url": "https://github.com/Digital-Process-Tools/claude-remember",
       "metadata": {
         "extra": {
-          "stars": 221
+          "stars": 222
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -13552,7 +14963,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 2115
+          "stars": 2118
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -13602,7 +15013,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 334070
+          "stars": 334702
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -13758,7 +15169,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 468
+          "stars": 469
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -13960,7 +15371,7 @@
           "tags": [
             "dbt"
           ],
-          "stars": 779
+          "stars": 780
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -14017,7 +15428,7 @@
           "tags": [
             "firebase"
           ],
-          "stars": 537
+          "stars": 538
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -14069,7 +15480,7 @@
         "extra": {
           "displayName": "AWS Amplify",
           "tags": [],
-          "stars": 959
+          "stars": 961
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -14086,7 +15497,7 @@
         "extra": {
           "displayName": "AWS Serverless",
           "tags": [],
-          "stars": 959
+          "stars": 961
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -14103,7 +15514,7 @@
         "extra": {
           "displayName": "Amazon Location Service",
           "tags": [],
-          "stars": 959
+          "stars": 961
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -14122,7 +15533,7 @@
           "tags": [
             "mongodb"
           ],
-          "stars": 213
+          "stars": 214
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -14542,7 +15953,7 @@
         "extra": {
           "displayName": "tldraw",
           "tags": [],
-          "stars": 51758
+          "stars": 51771
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -14561,7 +15972,7 @@
           "tags": [
             "amplitude"
           ],
-          "stars": 50
+          "stars": 51
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -14616,7 +16027,7 @@
           "tags": [
             "zapier"
           ],
-          "stars": 468
+          "stars": 469
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -14709,7 +16120,7 @@
           "tags": [
             "langfuse"
           ],
-          "stars": 353
+          "stars": 355
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -14748,7 +16159,7 @@
             "hugging",
             "huggingface"
           ],
-          "stars": 11481
+          "stars": 11484
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -14778,7 +16189,7 @@
       "kind": "third-party",
       "id": "redis-development",
       "name": "Redis",
-      "description": "Redis development best practices — data structures, query engine, vector search, caching, and performance optimization",
+      "description": "Redis development best practices — data structures, query engine, vector search, caching, and performance optimization, plus live lookup of the official redis.io documentation",
       "source_url": "https://github.com/redis/agent-skills",
       "metadata": {
         "extra": {
@@ -14786,11 +16197,11 @@
           "tags": [
             "redis"
           ],
-          "stars": 178
+          "stars": 179
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
-      "last_updated_at": "2026-04-10T16:23:15.365Z"
+      "last_updated_at": "2026-12-08T10:11:21.093Z"
     },
     {
       "tool": "cursor",
@@ -14846,7 +16257,7 @@
             "confluence",
             "loom"
           ],
-          "stars": 1207
+          "stars": 1208
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -14936,7 +16347,7 @@
           "tags": [
             "superpowers"
           ],
-          "stars": 334069
+          "stars": 334704
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -14953,7 +16364,7 @@
         "extra": {
           "displayName": "Compound Engineering",
           "tags": [],
-          "stars": 26354
+          "stars": 26361
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -15043,7 +16454,7 @@
           "tags": [
             "figma"
           ],
-          "stars": 2483
+          "stars": 2493
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -15101,7 +16512,7 @@
             "aws",
             "amazon"
           ],
-          "stars": 959
+          "stars": 961
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -15213,7 +16624,7 @@
           "tags": [
             "stripe"
           ],
-          "stars": 2115
+          "stars": 2118
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -15232,7 +16643,7 @@
           "tags": [
             "cloudflare"
           ],
-          "stars": 3609
+          "stars": 3611
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -15377,17 +16788,17 @@
     }
   ],
   "stats": {
-    "total": 893,
+    "total": 981,
     "by_tool": {
-      "cursor": 565,
+      "cursor": 653,
       "claude-code": 328
     },
     "by_kind": {
-      "first-party": 213,
-      "third-party": 680
+      "first-party": 298,
+      "third-party": 683
     },
     "latest_first_seen_at_by_tool": {
-      "cursor": "2026-12-06T06:21:59.638Z",
+      "cursor": "2026-12-08T10:11:21.093Z",
       "claude-code": "2026-11-14T05:26:11.194Z"
     }
   }
