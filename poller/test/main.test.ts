@@ -1,6 +1,13 @@
 // poller/test/main.test.ts
 import { describe, it, expect, vi } from 'vitest'
-import { fetchAllSources, ownerSourceId, preserveFromFailedSources } from '../src/main.js'
+import { diff } from '../src/differ.js'
+import { entryKey, type SnapshotFile } from '../src/sources/types.js'
+import {
+  fetchAllSources,
+  guardFetchedEntries,
+  ownerSourceId,
+  preserveFromFailedSources,
+} from '../src/main.js'
 import type { CatalogEntry, EntryKind, Source, ToolId } from '../src/sources/types.js'
 
 const NOW = '2026-04-22T00:00:00.000Z'
@@ -69,12 +76,14 @@ describe('ownerSourceId', () => {
     )
   })
 
-  it('attributes cursor first-party to cursor-builtin-commands', () => {
-    expect(ownerSourceId(entry('cursor', '/debug', { kind: 'first-party' }))).toBe('cursor-builtin-commands')
+  it('attributes cursor built-in commands to cursor-builtin-commands', () => {
+    expect(ownerSourceId(entry('cursor', 'builtin/review', { builtin: true }))).toBe('cursor-builtin-commands')
   })
 
-  it('attributes cursor third-party to cursor-marketplace', () => {
-    expect(ownerSourceId(entry('cursor', 'shadcn/ui', { kind: 'third-party' }))).toBe('cursor-marketplace')
+  it('attributes cursor marketplace plugins to cursor-marketplace, including first-party', () => {
+    // First-party marketplace plugins (github.com/cursor/plugins) are not built-in commands.
+    expect(ownerSourceId(entry('cursor', 'perigon', { kind: 'first-party' }))).toBe('cursor-marketplace')
+    expect(ownerSourceId(entry('cursor', 'stripe', { kind: 'third-party' }))).toBe('cursor-marketplace')
   })
 })
 
@@ -103,5 +112,79 @@ describe('preserveFromFailedSources', () => {
   it('returns fetched unchanged when no sources failed', () => {
     const fetched = [pluginAutofix]
     expect(preserveFromFailedSources(fetched, prev, new Set())).toBe(fetched)
+  })
+})
+
+describe('guardFetchedEntries', () => {
+  function snap(entries: CatalogEntry[]): Record<string, CatalogEntry> {
+    const map: Record<string, CatalogEntry> = {}
+    for (const e of entries) map[entryKey(e)] = e
+    return map
+  }
+
+  const stripe = entry('cursor', 'stripe', { kind: 'third-party' })
+  const perigon = entry('cursor', 'perigon', { kind: 'first-party' })
+  const builtin = entry('cursor', 'builtin/review', { builtin: true })
+  const claude = entry('claude-code', 'autofix-bot', { kind: 'third-party' })
+
+  it('preserves marketplace plugins when that source returns nothing', () => {
+    const prev = snap([stripe, perigon, claude])
+    const { entries, failedSourceIds } = guardFetchedEntries([claude], prev, new Set())
+    expect([...failedSourceIds]).toEqual(['cursor-marketplace'])
+    expect(entries.map((e) => e.id).sort()).toEqual(['autofix-bot', 'perigon', 'stripe'])
+  })
+
+  it('preserves built-in commands without resurrecting marketplace plugins', () => {
+    const prev = snap([stripe, perigon, builtin])
+    const refreshed = entry('cursor', 'stripe', { kind: 'third-party' })
+    const stillThere = entry('cursor', 'perigon', { kind: 'first-party' })
+    const { entries, failedSourceIds } = guardFetchedEntries([refreshed, stillThere], prev, new Set())
+    expect([...failedSourceIds]).toEqual(['cursor-builtin-commands'])
+    expect(entries.map((e) => e.id).sort()).toEqual(['builtin/review', 'perigon', 'stripe'])
+  })
+
+  it('does not preserve a genuine single-plugin removal', () => {
+    const paddle = entry('cursor', 'paddle', { kind: 'third-party' })
+    const prev = snap([stripe, paddle])
+    const { entries, failedSourceIds } = guardFetchedEntries([stripe], prev, new Set())
+    expect(failedSourceIds.size).toBe(0)
+    expect(entries.map((e) => e.id)).toEqual(['stripe'])
+  })
+
+  it('keeps prior marketplace rows when the source threw and built-ins succeeded', () => {
+    const prev = snap([stripe, perigon, builtin])
+    const { entries, failedSourceIds } = guardFetchedEntries(
+      [builtin],
+      prev,
+      new Set(['cursor-marketplace']),
+    )
+    expect(failedSourceIds.has('cursor-marketplace')).toBe(true)
+    expect(entries.map((e) => e.id).sort()).toEqual(['builtin/review', 'perigon', 'stripe'])
+  })
+
+  it('does not flag a source that was already empty', () => {
+    const prev = snap([claude])
+    const { entries, failedSourceIds } = guardFetchedEntries([claude], prev, new Set())
+    expect(failedSourceIds.size).toBe(0)
+    expect(entries.map((e) => e.id)).toEqual(['autofix-bot'])
+  })
+
+  it('returns the fetch unchanged when there is no previous snapshot', () => {
+    const result = guardFetchedEntries([stripe], null, new Set())
+    expect(result.entries).toEqual([stripe])
+    expect(result.failedSourceIds.size).toBe(0)
+  })
+
+  it('does not wipe cursor rows or emit removals when the whole tool comes back empty', () => {
+    const prevEntries = snap([stripe, perigon, claude])
+    const prev: SnapshotFile = {
+      schema_version: 1,
+      generated_at: NOW,
+      entries: prevEntries,
+    }
+    const { entries } = guardFetchedEntries([claude], prevEntries, new Set())
+    const events = diff(prev, entries, NOW)
+    expect(events.filter((e) => e.type === 'removed')).toEqual([])
+    expect(entries.map((e) => entryKey(e)).sort()).toEqual(Object.keys(prevEntries).sort())
   })
 })

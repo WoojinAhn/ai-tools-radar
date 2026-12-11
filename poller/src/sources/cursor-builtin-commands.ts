@@ -277,14 +277,12 @@ export class CursorBuiltinCommandsSource implements Source {
   readonly id = 'cursor-builtin-commands'
 
   async fetch(): Promise<CatalogEntry[]> {
-    try {
-      console.log('[cursor-builtin-commands] fetching changelog pages')
-      const entries = await fetchAllPages()
-      console.log(`[cursor-builtin-commands] found ${entries.length} built-in commands`)
-      return entries
-    } catch (err) {
-      console.warn('[cursor-builtin-commands] fetch failed, returning empty:', err)
-      return []
-    }
+    // Failures must propagate. 404s are handled inside fetchAllPages (end of
+    // pagination) and are not source failures. Returning [] on a real error
+    // makes main.ts drop every prior built-in command from the snapshot.
+    console.log('[cursor-builtin-commands] fetching changelog pages')
+    const entries = await fetchAllPages()
+    console.log(`[cursor-builtin-commands] found ${entries.length} built-in commands`)
+    return entries
   }
 }

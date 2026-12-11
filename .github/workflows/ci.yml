@@ -10,6 +10,9 @@ jobs:
   poller:
     name: Poller (typecheck + tests)
     runs-on: ubuntu-latest
+    env:
+      # Keep the poller test process on the same header limit as daily-poll.yml.
+      NODE_OPTIONS: "--max-http-header-size=65536"
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v6

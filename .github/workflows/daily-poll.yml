@@ -16,6 +16,10 @@ concurrency:
 jobs:
   poll:
     runs-on: ubuntu-latest
+    env:
+      # cursor.com response headers are ~16.4 KB (CSP alone is ~14 KB) and
+      # overflow Node's 16 KiB default: "Parse Error: Header overflow".
+      NODE_OPTIONS: "--max-http-header-size=65536"
     steps:
       - name: Checkout
         uses: actions/checkout@v7

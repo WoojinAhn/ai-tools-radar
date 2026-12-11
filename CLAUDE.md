@@ -78,7 +78,8 @@ A local poll writes real files under `state/`, `catalog/`, `digests/`. Review th
 - `state/snapshot.json` entries are sorted by key before serialization so byte-identical states produce byte-identical files.
 - `state/events.jsonl` is append-only. Never rewrite prior lines.
 - Diffing ignores `source_url` (noise). `fetched_at` is preserved on `state/snapshot.json` but no longer serialized into `catalog/data.json` so data-only commits don't churn every entry on every poll.
-- Differ has a transient-failure guard: if a tool returns zero entries but previously had entries, removals for that tool are skipped (prevents false removal events when `cursor.com` is unreachable).
+- Differ has a transient-failure guard: if a tool returns zero entries but previously had entries, removal *events* for that tool are skipped. The guard does not keep those rows in the snapshot. `guardFetchedEntries` in `main.ts` preserves prior entries when a source throws, and when a previously populated source comes back empty, so a fetch failure cannot wipe `state/snapshot.json`.
+- `fetchHtml` requires Node's HTTP header limit to be at least 64 KiB (`--max-http-header-size=65536` in the poller npm scripts and GitHub Actions). `cursor.com` response headers sit just above the 16 KiB default.
 - First run is special: bootstrap mode writes the snapshot without emitting events or a digest.
 
 ## Idempotency

@@ -29,9 +29,8 @@ export class ClaudePluginsSource implements Source {
 
   async fetch(): Promise<CatalogEntry[]> {
     const marketplace = await this.readMarketplaceJson()
-    if (!marketplace) {
-      console.warn('[claude-plugins] marketplace.json: missing or malformed')
-      return []
+    if (!Array.isArray(marketplace.plugins)) {
+      throw new Error('marketplace.json: missing or malformed')
     }
     console.log(`[claude-plugins] marketplace.json: ${marketplace.plugins.length} plugins`)
 
@@ -79,21 +78,33 @@ export class ClaudePluginsSource implements Source {
     return false
   }
 
-  private async readMarketplaceJson(): Promise<MarketplaceJson | null> {
+  private async readMarketplaceJson(): Promise<MarketplaceJson> {
+    let data: unknown
     try {
-      const { data } = await this.octokit.rest.repos.getContent({
+      const res = await this.octokit.rest.repos.getContent({
         owner: OWNER,
         repo: REPO,
         path: '.claude-plugin/marketplace.json',
       })
-      if (Array.isArray(data)) return null
-      const file = data as { type?: string; content?: string; encoding?: string }
-      if (file.type !== 'file' || typeof file.content !== 'string') return null
+      data = res.data
+    } catch (err) {
+      const message = (err as Error).message
+      console.warn(`[claude-plugins] marketplace.json: ${message}`)
+      throw new Error(`marketplace.json: ${message}`)
+    }
+    if (Array.isArray(data) || data === null || typeof data !== 'object') {
+      throw new Error('marketplace.json: missing or malformed')
+    }
+    const file = data as { type?: string; content?: string; encoding?: string }
+    if (file.type !== 'file' || typeof file.content !== 'string') {
+      throw new Error('marketplace.json: missing or malformed')
+    }
+    try {
       const decoded = Buffer.from(file.content, (file.encoding ?? 'base64') as BufferEncoding).toString('utf8')
       return JSON.parse(decoded) as MarketplaceJson
     } catch (err) {
       console.warn(`[claude-plugins] marketplace.json: ${(err as Error).message}`)
-      return null
+      throw new Error('marketplace.json: missing or malformed')
     }
   }
 

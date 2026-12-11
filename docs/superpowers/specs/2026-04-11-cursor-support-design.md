@@ -31,8 +31,9 @@ Add Cursor as a second tracked tool alongside Claude Code. The site becomes a mu
 | Cursor marketplace source | `cursor.com/marketplace` HTML fetch → RSC payload `initialPlugins` parse |
 | Cursor built-in source | `cursor.com/changelog` pages → `{"children":"/command"}` pattern extraction |
 | First-party detection | Claude Code: `kind` field from repo directory. Cursor: `repositoryUrl === github.com/cursor/plugins` |
-| Failure handling | If `cursor.com` fetch fails, log warning and return empty (don't block Claude Code polling) |
-| Differ guard | Skip removal detection for a tool when it returned zero entries but previously had entries (transient failure protection) |
+| Failure handling | Propagate fetch errors (do not return `[]`). Preserve prior snapshot entries for failed sources, and for any source that drops from a non-empty snapshot to 0 entries. |
+| Differ guard | Skip removal *events* when a tool is entirely absent. That does not keep snapshot rows; `guardFetchedEntries` preserves them before `writeSnapshot`. |
+| HTTP headers | Start the poller with `--max-http-header-size=65536`. `cursor.com` response headers are ~16.4 KB and overflow Node's 16 KiB default. |
 | Site components | Reuse existing Stats, SearchBox, FilterBar, EntryCard — no new components except ToolTabs |
 
 ## 4. Poller Architecture
@@ -79,16 +80,20 @@ export function registerSources(octokit: Octokit): Source[] {
 
 ### 4.3 Error handling
 
-Both Cursor sources wrap fetch in try/catch. On failure:
-- Log `[cursor-marketplace] fetch failed: <error>, skipping`
-- Return empty array (not throw)
-- Existing Claude Code sources unaffected
+Cursor sources do not swallow fetch errors. A failure (network, non-404 HTTP, header overflow) propagates to `fetchAllSources`, which records the source id and continues with the other sources. `guardFetchedEntries` then:
 
-This means a `cursor.com` outage produces zero Cursor entries for that poll cycle, which the differ treats as "all removed". To avoid false removal events on transient failures, the differ should skip removal detection for a tool when that tool returned zero entries AND the previous snapshot had entries for it. This is a targeted guard, not a general mechanism.
+- keeps prior snapshot entries owned by any failed source
+- treats a source that returns zero entries when the previous snapshot had entries for it as a failure, and preserves those entries too
+
+Ownership follows the entry, not `kind` alone. Cursor marketplace plugins — including first-party plugins whose `repositoryUrl` is `github.com/cursor/plugins` — belong to `cursor-marketplace`. Only entries with `metadata.extra.builtin === true` belong to `cursor-builtin-commands`.
+
+The differ still skips removal *events* when an entire tool is absent from the current list. That guard does not write the snapshot. Preservation happens before `writeSnapshot`, so a failed fetch cannot commit an empty Cursor catalog. Changelog 404s stay inside `fetchAllPages` (end of pagination) and are not source failures.
+
+`fetchHtml` refuses to run when `http.maxHeaderSize` is below 64 KiB, so a misconfigured process fails the source instead of returning an empty catalog.
 
 ### 4.4 No new dependencies
 
-Both sources use Node.js built-in `https` module, same as `ClaudeBuiltinSkillsSource`. No npm packages added.
+Both sources use Node.js built-in `http`/`https`, same as `ClaudeBuiltinSkillsSource`. No npm packages added. The header limit is a Node process flag (`--max-http-header-size=65536` on the poller npm scripts, `daily-poll.yml`, and `ci.yml`), not a library.
 
 ## 5. Site Architecture
 

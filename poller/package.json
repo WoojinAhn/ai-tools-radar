@@ -4,9 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "poll": "tsx src/main.ts",
-    "test": "vitest run",
-    "test:watch": "vitest",
+    "poll": "node --max-http-header-size=65536 --import tsx src/main.ts",
+    "test": "node --max-http-header-size=65536 ./node_modules/vitest/vitest.mjs run",
+    "test:watch": "node --max-http-header-size=65536 ./node_modules/vitest/vitest.mjs",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
