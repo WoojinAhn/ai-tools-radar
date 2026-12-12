@@ -1,5 +1,7 @@
 # Cursor Support Implementation Plan
 
+> **Rename (2026-12-12):** Cursor is now **Grok Build** (`grokbuild`), at `/grokbuild/`. This plan is the original implementation record and still names `cursor` source files and `cursor.com` URLs. Those upstream URLs are still correct. Current code lives in `poller/src/sources/grokbuild-marketplace.ts` and `poller/src/sources/grokbuild-builtin-commands.ts`.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Add Cursor as a second tracked tool with marketplace plugins (91) and built-in commands (19), served on a separate `/cursor/` page with a GNB tab bar for tool switching.

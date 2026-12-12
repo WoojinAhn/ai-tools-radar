@@ -68,7 +68,8 @@ function renderRemovedSection(removed: RemovedEvent[]): string {
 
 function displayTool(tool: string): string {
   if (tool === 'claude-code') return 'Claude Code'
-  if (tool === 'cursor') return 'Cursor'
+  // Historical event keys may still say `cursor` if a digest is re-rendered.
+  if (tool === 'grokbuild' || tool === 'cursor') return 'Grok Build'
   return tool
 }
 

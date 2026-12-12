@@ -1,6 +1,6 @@
-// poller/test/sources/cursor-marketplace.test.ts
+// poller/test/sources/grokbuild-marketplace.test.ts
 import { describe, it, expect } from 'vitest'
-import { parseMarketplace } from '../../src/sources/cursor-marketplace.js'
+import { parseMarketplace } from '../../src/sources/grokbuild-marketplace.js'
 
 /**
  * Build a mock RSC HTML page with the given plugin JSON fragments
@@ -22,7 +22,7 @@ describe('parseMarketplace', () => {
 
     expect(entries).toHaveLength(1)
     expect(entries[0]).toMatchObject({
-      tool: 'cursor',
+      tool: 'grokbuild',
       kind: 'third-party',
       id: 'stripe',
       name: 'Stripe',
@@ -37,7 +37,7 @@ describe('parseMarketplace', () => {
 
     expect(entries).toHaveLength(1)
     expect(entries[0]).toMatchObject({
-      tool: 'cursor',
+      tool: 'grokbuild',
       kind: 'first-party',
       id: 'cursor-tab',
       name: 'Cursor Tab',

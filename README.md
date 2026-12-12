@@ -7,7 +7,7 @@ Currently tracking two tools:
 | Tool | Marketplace | Built-in | Source |
 |---|---|---|---|
 | **Claude Code** | Plugins | Skills | GitHub API (`marketplace.json`) + npm bundle |
-| **Cursor** | Plugins | Commands | `cursor.com` RSC payload + changelog |
+| **Grok Build** | Plugins | Commands | `cursor.com` RSC payload + changelog |
 
 ## How it works
 
@@ -16,8 +16,8 @@ cron 09:00 KST (daily)
   │
   ├─ Claude Code: fetch marketplace.json via GitHub API
   ├─ Claude Code: fetch built-in skills via npm registry (parse native binary)
-  ├─ Cursor: fetch marketplace via cursor.com/marketplace (RSC payload parse)
-  ├─ Cursor: fetch built-in commands via cursor.com/changelog
+  ├─ Grok Build: fetch marketplace via cursor.com/marketplace (RSC payload parse)
+  ├─ Grok Build: fetch built-in commands via cursor.com/changelog
   ├─ Diff against state/snapshot.json
   │
   ├─ No changes → exit silently
@@ -34,7 +34,7 @@ On days when nothing changes, nothing happens — no commit, no noise.
 
 **https://woojinahn.github.io/ai-tools-radar/**
 
-- Tool tabs: Claude Code / Cursor (separate pages)
+- Tool tabs: Claude Code / Grok Build (separate pages)
 - Marketplace Plugins catalog with search and filter (first-party / third-party)
 - Built-in Skills / Commands section per tool
 - Per-entry detail pages
@@ -47,15 +47,15 @@ poller/          TypeScript — fetches, diffs, writes state
   src/sources/     4 source adapters:
                      ClaudePluginsSource (GitHub API)
                      ClaudeBuiltinSkillsSource (npm registry)
-                     CursorMarketplaceSource (cursor.com HTML)
-                     CursorBuiltinCommandsSource (cursor.com HTML)
+                     GrokBuildMarketplaceSource (cursor.com HTML)
+                     GrokBuildBuiltinCommandsSource (cursor.com HTML)
   src/writers/     Snapshot, events, catalog, digest, artifacts
   src/differ.ts    Pure diff engine (field-level changes)
   src/main.ts      Orchestrator with bootstrap mode
   test/            Vitest
 
 site/            Astro 5 + Tailwind 4 — static catalog site
-  src/pages/       / (Claude Code), /cursor/, digests, entries, about
+  src/pages/       / (Claude Code), /grokbuild/ (/cursor/ redirects), digests, entries, about
   src/components/  ToolTabs, EntryCard, Stats, NewBadge, SearchBox, FilterBar
 
 state/           Poller-written (committed to git)
@@ -110,5 +110,5 @@ The `CatalogEntry` interface is the universal contract. Everything downstream (d
 ## Design docs
 
 - **Original spec:** [`docs/superpowers/specs/2026-04-09-ai-tools-radar-design.md`](docs/superpowers/specs/2026-04-09-ai-tools-radar-design.md)
-- **Cursor support spec:** [`docs/superpowers/specs/2026-04-11-cursor-support-design.md`](docs/superpowers/specs/2026-04-11-cursor-support-design.md)
-- **Cursor support plan:** [`docs/superpowers/plans/2026-04-11-cursor-support.md`](docs/superpowers/plans/2026-04-11-cursor-support.md)
+- **Grok Build support spec:** [`docs/superpowers/specs/2026-04-11-cursor-support-design.md`](docs/superpowers/specs/2026-04-11-cursor-support-design.md) (originally written as Cursor support; upstream pages are still on `cursor.com`)
+- **Grok Build support plan:** [`docs/superpowers/plans/2026-04-11-cursor-support.md`](docs/superpowers/plans/2026-04-11-cursor-support.md)

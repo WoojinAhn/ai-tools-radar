@@ -64,6 +64,45 @@ describe('buildCatalog', () => {
     expect(view.last_updated_at).toBe('2026-04-09T00:00:00.000Z')
   })
 
+  it('keeps first_seen_at from historical cursor event keys after the grokbuild rename', () => {
+    const stripe = entry('stripe', {
+      tool: 'grokbuild',
+      kind: 'third-party',
+      description: 'Payments',
+      source_url: 'https://github.com/stripe/ai',
+    })
+    const events: Event[] = [
+      {
+        ts: '2026-04-11T00:00:00.000Z',
+        type: 'added',
+        key: 'cursor/third-party/stripe',
+        entry: stripe,
+      },
+      {
+        ts: '2026-05-01T00:00:00.000Z',
+        type: 'updated',
+        key: 'cursor/third-party/stripe',
+        changes: [{ path: 'description', before: 'old', after: 'Payments' }],
+      },
+      {
+        ts: '2026-06-01T00:00:00.000Z',
+        type: 'updated',
+        key: 'grokbuild/third-party/stripe',
+        changes: [{ path: 'description', before: 'Payments', after: 'Payments' }],
+      },
+    ]
+    const catalog = buildCatalog([stripe], events, '2026-12-12T00:00:00.000Z')
+    const view = catalog.entries[0]!
+    expect(view.tool).toBe('grokbuild')
+    expect(view.first_seen_at).toBe('2026-04-11T00:00:00.000Z')
+    expect(view.last_updated_at).toBe('2026-06-01T00:00:00.000Z')
+    expect(view.source_url).toBe('https://github.com/stripe/ai')
+    expect(catalog.stats.by_tool).toEqual({ grokbuild: 1 })
+    expect(catalog.stats.latest_first_seen_at_by_tool).toEqual({
+      grokbuild: '2026-04-11T00:00:00.000Z',
+    })
+  })
+
   it('sorts entries by first_seen_at descending (newest first)', () => {
     const events: Event[] = [
       { ts: '2026-01-01T00:00:00.000Z', type: 'added', key: 'claude-code/first-party/old', entry: entry('old') },

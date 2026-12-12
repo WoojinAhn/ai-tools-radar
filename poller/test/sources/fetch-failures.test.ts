@@ -6,8 +6,8 @@ vi.mock('../../src/sources/http.js', () => ({
 }))
 
 import { fetchHtml } from '../../src/sources/http.js'
-import { CursorBuiltinCommandsSource } from '../../src/sources/cursor-builtin-commands.js'
-import { CursorMarketplaceSource } from '../../src/sources/cursor-marketplace.js'
+import { GrokBuildBuiltinCommandsSource } from '../../src/sources/grokbuild-builtin-commands.js'
+import { GrokBuildMarketplaceSource } from '../../src/sources/grokbuild-marketplace.js'
 
 const mockedFetchHtml = vi.mocked(fetchHtml)
 
@@ -16,21 +16,21 @@ describe('source fetch failures propagate', () => {
     mockedFetchHtml.mockReset()
   })
 
-  it('CursorMarketplaceSource rejects header overflow instead of returning []', async () => {
+  it('GrokBuildMarketplaceSource rejects header overflow instead of returning []', async () => {
     mockedFetchHtml.mockRejectedValue(
       Object.assign(new Error('Parse Error: Header overflow'), { code: 'HPE_HEADER_OVERFLOW' }),
     )
-    await expect(new CursorMarketplaceSource().fetch()).rejects.toThrow(/Header overflow/)
+    await expect(new GrokBuildMarketplaceSource().fetch()).rejects.toThrow(/Header overflow/)
   })
 
-  it('CursorBuiltinCommandsSource rejects non-404 fetch errors', async () => {
+  it('GrokBuildBuiltinCommandsSource rejects non-404 fetch errors', async () => {
     mockedFetchHtml.mockRejectedValue(new Error('Parse Error: Header overflow'))
-    await expect(new CursorBuiltinCommandsSource().fetch()).rejects.toThrow(/Header overflow/)
+    await expect(new GrokBuildBuiltinCommandsSource().fetch()).rejects.toThrow(/Header overflow/)
   })
 
-  it('CursorBuiltinCommandsSource still ends pagination on HTTP 404', async () => {
+  it('GrokBuildBuiltinCommandsSource still ends pagination on HTTP 404', async () => {
     mockedFetchHtml.mockRejectedValue(new Error('HTTP 404 for https://cursor.com/changelog'))
-    const entries = await new CursorBuiltinCommandsSource().fetch()
+    const entries = await new GrokBuildBuiltinCommandsSource().fetch()
     expect(entries).toEqual([])
   })
 })
