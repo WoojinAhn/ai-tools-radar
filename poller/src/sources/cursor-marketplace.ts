@@ -67,15 +67,12 @@ export class CursorMarketplaceSource implements Source {
   readonly id = 'cursor-marketplace'
 
   async fetch(): Promise<CatalogEntry[]> {
-    try {
-      console.log('[cursor-marketplace] fetching marketplace page')
-      const html = await fetchHtml(MARKETPLACE_URL)
-      const entries = parseMarketplace(html)
-      console.log(`[cursor-marketplace] found ${entries.length} plugins`)
-      return entries
-    } catch (err) {
-      console.warn('[cursor-marketplace] fetch failed, returning empty:', err)
-      return []
-    }
+    // Failures must propagate. Returning [] makes main.ts treat the source as
+    // healthy and drop every prior marketplace entry from the snapshot.
+    console.log('[cursor-marketplace] fetching marketplace page')
+    const html = await fetchHtml(MARKETPLACE_URL)
+    const entries = parseMarketplace(html)
+    console.log(`[cursor-marketplace] found ${entries.length} plugins`)
+    return entries
   }
 }

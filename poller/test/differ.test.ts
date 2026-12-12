@@ -110,7 +110,7 @@ describe('diff', () => {
     expect(events[0]!.key).toBe('claude-code/first-party/builtin/loop')
   })
 
-  it('skips removals for a tool when current fetch returned zero entries', () => {
+  it('skips removal events for a tool when current fetch returned zero entries', () => {
     const prev = snapshot([
       entry({ id: 'a' }),
       { ...entry({ id: 'x' }), tool: 'cursor' as const },

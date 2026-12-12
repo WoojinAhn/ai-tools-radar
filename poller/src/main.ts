@@ -3,7 +3,7 @@ import { Octokit } from '@octokit/rest'
 import { resolve } from 'node:path'
 import { diff } from './differ.js'
 import { registerSources } from './sources/index.js'
-import type { CatalogEntry, Event, Source } from './sources/types.js'
+import { entryKey, type CatalogEntry, type Event, type Source } from './sources/types.js'
 import { buildCatalog, writeCatalog } from './writers/catalog.js'
 import { writeDigest } from './writers/digest-md.js'
 import { appendEvents, readAllEvents } from './writers/events.js'
@@ -51,6 +51,10 @@ export async function fetchAllSources(sources: Source[]): Promise<FetchResult> {
  * Attribute a catalog entry back to the source that produced it.
  * Used to preserve snapshot entries when their originating source fails on this poll,
  * instead of wrongly emitting removal events for every entry of the same tool.
+ *
+ * Cursor marketplace plugins are first-party when `repositoryUrl` points at
+ * github.com/cursor/plugins, but they still come from `cursor-marketplace`.
+ * Only `metadata.extra.builtin === true` entries come from `cursor-builtin-commands`.
  */
 export function ownerSourceId(entry: CatalogEntry): string {
   if (entry.tool === 'claude-code') {
@@ -58,10 +62,65 @@ export function ownerSourceId(entry: CatalogEntry): string {
     return 'anthropics/claude-plugins-official'
   }
   if (entry.tool === 'cursor') {
-    if (entry.kind === 'first-party') return 'cursor-builtin-commands'
+    if (entry.metadata.extra?.builtin === true) return 'cursor-builtin-commands'
     return 'cursor-marketplace'
   }
   return 'unknown'
+}
+
+/**
+ * Sources that previously contributed entries and now returned none.
+ * A genuine upstream wipe of an entire source is suspicious: treat it as a
+ * failure so prior rows are preserved instead of committed away.
+ */
+export function suspiciousEmptySourceIds(
+  fetched: CatalogEntry[],
+  prevEntries: Record<string, CatalogEntry>,
+): string[] {
+  const fetchedCounts = new Map<string, number>()
+  for (const entry of fetched) {
+    const id = ownerSourceId(entry)
+    fetchedCounts.set(id, (fetchedCounts.get(id) ?? 0) + 1)
+  }
+  const prevCounts = new Map<string, number>()
+  for (const prev of Object.values(prevEntries)) {
+    const id = ownerSourceId(prev)
+    prevCounts.set(id, (prevCounts.get(id) ?? 0) + 1)
+  }
+  const ids: string[] = []
+  for (const [sourceId, prevCount] of prevCounts) {
+    if (prevCount > 0 && (fetchedCounts.get(sourceId) ?? 0) === 0) ids.push(sourceId)
+  }
+  ids.sort()
+  return ids
+}
+
+/**
+ * Apply fetch-failure preservation and the empty-source guard, then check that
+ * every entry owned by a failed source is still present.
+ */
+export function guardFetchedEntries(
+  fetched: CatalogEntry[],
+  prevEntries: Record<string, CatalogEntry> | null,
+  failedSourceIds: ReadonlySet<string>,
+): { entries: CatalogEntry[]; failedSourceIds: Set<string> } {
+  const failed = new Set(failedSourceIds)
+  if (prevEntries) {
+    for (const id of suspiciousEmptySourceIds(fetched, prevEntries)) failed.add(id)
+  }
+  const entries = prevEntries
+    ? preserveFromFailedSources(fetched, prevEntries, failed)
+    : fetched
+  if (prevEntries) {
+    const have = new Set(entries.map((e) => entryKey(e)))
+    for (const [key, prev] of Object.entries(prevEntries)) {
+      const owner = ownerSourceId(prev)
+      if (failed.has(owner) && !have.has(key)) {
+        throw new Error(`[poller] failed to preserve ${key} from failed source ${owner}`)
+      }
+    }
+  }
+  return { entries, failedSourceIds: failed }
 }
 
 export function preserveFromFailedSources(
@@ -93,12 +152,22 @@ async function main(): Promise<void> {
   const sources = registerSources(octokit)
 
   console.log(`[poller] fetching from ${sources.length} source(s)`)
-  const { entries, failedSourceIds } = await fetchAllSources(sources)
+  const { entries: fetchedEntries, failedSourceIds } = await fetchAllSources(sources)
 
   const prevSnapshot = await readSnapshot(PATHS.snapshot)
-  const fetched = prevSnapshot
-    ? preserveFromFailedSources(entries, prevSnapshot.entries, failedSourceIds)
-    : entries
+  const guarded = guardFetchedEntries(
+    fetchedEntries,
+    prevSnapshot?.entries ?? null,
+    failedSourceIds,
+  )
+  for (const id of guarded.failedSourceIds) {
+    if (!failedSourceIds.has(id)) {
+      console.error(
+        `[poller] ${id}: returned 0 entries but snapshot has prior entries — preserving previous entries`,
+      )
+    }
+  }
+  const fetched = guarded.entries
 
   await enrichStars(fetched, octokit)
 
@@ -130,7 +199,11 @@ async function main(): Promise<void> {
   await writeCatalog(PATHS.catalog, catalog)
 
   if (events.length === 0) {
-    const msg = `chore: update star counts (${date})\n\nNo additions or metadata changes.\n`
+    const preserved = [...guarded.failedSourceIds].sort()
+    const note = preserved.length > 0
+      ? `Preserved prior entries from failed source(s): ${preserved.join(', ')}.\n`
+      : 'No additions or metadata changes.\n'
+    const msg = `chore: update star counts (${date})\n\n${note}`
     await writeFileAtomic(`${PATHS.artifactDir}/commit-message.txt`, msg)
     console.log('[poller] no diff events (snapshot/catalog updated for stars)')
     return

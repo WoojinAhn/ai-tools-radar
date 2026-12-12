@@ -180,11 +180,10 @@ describe('ClaudePluginsSource', () => {
     expect(entries).toHaveLength(2)
   })
 
-  it('returns empty array when marketplace.json is missing', async () => {
+  it('throws when marketplace.json cannot be read', async () => {
     const getContent = vi.fn(async () => { throw Object.assign(new Error('not found'), { status: 404 }) })
     const octokit = { rest: { repos: { getContent } } } as unknown as Octokit
     const src = new ClaudePluginsSource(octokit, () => NOW)
-    const entries = await src.fetch()
-    expect(entries).toEqual([])
+    await expect(src.fetch()).rejects.toThrow(/marketplace\.json: not found/)
   })
 })

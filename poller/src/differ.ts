@@ -44,6 +44,9 @@ export function diff(prev: SnapshotFile, current: CatalogEntry[], now: string): 
   for (const key of Object.keys(prev.entries)) {
     if (!currentMap.has(key)) {
       const prevEntry = prev.entries[key]!
+      // Suppress removal events when a whole tool is missing. This does not
+      // keep the rows: callers must preserve prior entries (guardFetchedEntries)
+      // before writing the snapshot, or the empty fetch is still committed.
       if (!currentTools.has(prevEntry.tool)) continue
       events.push({ ts: now, type: 'removed', key, previous: prevEntry })
     }
