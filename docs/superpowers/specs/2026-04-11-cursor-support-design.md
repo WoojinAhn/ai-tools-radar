@@ -1,5 +1,7 @@
 # Cursor Support — Design Document
 
+> **Rename (2026-12-12):** Cursor is now **Grok Build** (`grokbuild`). The catalog route is `/grokbuild/` (`/cursor/` redirects there). Upstream fetches still use `https://cursor.com/marketplace`, `https://cursor.com/changelog`, and `github.com/cursor/plugins` — those URLs still serve this catalog. This file is the original design record. Current source classes are `GrokBuildMarketplaceSource` and `GrokBuildBuiltinCommandsSource`.
+
 - **Date:** 2026-04-11
 - **Status:** Draft
 - **Author:** WoojinAhn (brainstormed with Claude)

@@ -14,7 +14,7 @@ const detailHref = `${import.meta.env.BASE_URL}/entries/${entry.tool}/${entry.ki
 ---
 
 <article
-  class="border border-neutral-800 rounded-lg p-5 hover:border-neutral-600 transition-colors"
+  class="min-w-0 border border-neutral-800 rounded-lg p-5 hover:border-neutral-600 transition-colors [overflow-wrap:anywhere]"
   data-tool={entry.tool}
   data-kind={entry.kind}
   data-search={`${entry.name} ${entry.description ?? ''}`.toLowerCase()}

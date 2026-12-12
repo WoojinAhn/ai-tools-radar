@@ -1,5 +1,5 @@
 // site/src/lib/types.ts
-export type ToolId = 'claude-code' | 'cursor'
+export type ToolId = 'claude-code' | 'grokbuild'
 export type EntryKind = 'first-party' | 'third-party'
 
 export interface CatalogEntryView {

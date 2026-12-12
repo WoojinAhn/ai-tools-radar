@@ -7,6 +7,7 @@ import type {
   Event,
 } from '../sources/types.js'
 import { entryKey } from '../sources/types.js'
+import { canonicalEntryKey } from '../tool-id.js'
 import { writeFileAtomic } from './fs-utils.js'
 
 export function buildCatalog(
@@ -17,9 +18,12 @@ export function buildCatalog(
   const byKey = new Map<string, { firstSeen: string; lastUpdated: string }>()
 
   for (const event of events) {
-    const existing = byKey.get(event.key)
+    // Events written before the Grok Build rename use `cursor/...` keys.
+    // Fold them onto `grokbuild/...` so first_seen_at survives the rename.
+    const key = canonicalEntryKey(event.key)
+    const existing = byKey.get(key)
     if (!existing) {
-      byKey.set(event.key, { firstSeen: event.ts, lastUpdated: event.ts })
+      byKey.set(key, { firstSeen: event.ts, lastUpdated: event.ts })
       continue
     }
     if (event.ts < existing.firstSeen) existing.firstSeen = event.ts

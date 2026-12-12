@@ -5,20 +5,34 @@ import { catalog, isBuiltin } from '../../../../lib/catalog.ts'
 import { displayTool } from '../../../../lib/format.ts'
 
 export function getStaticPaths() {
-  return catalog.entries.map((entry) => ({
+  const current = catalog.entries.map((entry) => ({
     params: { tool: entry.tool, kind: entry.kind, id: entry.id },
     props: { entry },
   }))
+  // Bookmarks from before the Grok Build rename used /entries/cursor/...
+  const legacy = catalog.entries
+    .filter((entry) => entry.tool === 'grokbuild')
+    .map((entry) => ({
+      params: { tool: 'cursor', kind: entry.kind, id: entry.id },
+      props: { entry, legacyRedirect: true },
+    }))
+  return [...current, ...legacy]
 }
 
-const { entry } = Astro.props
+const { entry, legacyRedirect = false } = Astro.props
+if (legacyRedirect) {
+  return Astro.redirect(
+    `${import.meta.env.BASE_URL}/entries/grokbuild/${entry.kind}/${entry.id}/`,
+  )
+}
 // Claude Code's catalog lives at `/` (canonical); `/claude-code/` is a redirect.
 const toolPath = entry.tool === 'claude-code' ? '' : `/${entry.tool}/`
+const builtinSection = entry.tool === 'claude-code' ? 'skills' : 'commands'
 const backHref = isBuiltin(entry)
-  ? `${import.meta.env.BASE_URL}${toolPath}#builtin-${entry.tool === 'cursor' ? 'commands' : 'skills'}`
+  ? `${import.meta.env.BASE_URL}${toolPath}#builtin-${builtinSection}`
   : `${import.meta.env.BASE_URL}${toolPath || '/'}`
 const backLabel = isBuiltin(entry)
-  ? `← Back to built-in ${entry.tool === 'cursor' ? 'commands' : 'skills'}`
+  ? `← Back to built-in ${builtinSection}`
   : `← Back to ${displayTool(entry.tool)} catalog`
 ---
 
@@ -35,7 +49,7 @@ const backLabel = isBuiltin(entry)
   </header>
 
   {entry.description && (
-    <p class="text-neutral-300 mb-8 text-lg leading-relaxed">{entry.description}</p>
+    <p class="text-neutral-300 mb-8 text-lg leading-relaxed [overflow-wrap:anywhere]">{entry.description}</p>
   )}
 
   <dl class="grid gap-4 text-sm">
@@ -50,7 +64,7 @@ const backLabel = isBuiltin(entry)
     <div>
       <dt class="text-neutral-500">Source</dt>
       <dd>
-        <a href={entry.source_url} class="text-blue-400 underline">{entry.source_url}</a>
+        <a href={entry.source_url} class="text-blue-400 underline [overflow-wrap:anywhere]">{entry.source_url}</a>
       </dd>
     </div>
   </dl>
