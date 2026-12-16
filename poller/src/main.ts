@@ -11,6 +11,7 @@ import { readSnapshot, writeSnapshot } from './writers/snapshot.js'
 import { writeArtifacts } from './writers/artifacts.js'
 import { writeFileAtomic } from './writers/fs-utils.js'
 import { enrichStars } from './enrich-stars.js'
+import { canonicalizeSnapshot } from './tool-id.js'
 
 const REPO_ROOT = resolve(process.cwd(), '..')
 // `npm run poll` is invoked with cwd = poller/, so repo root is one level up.
@@ -52,18 +53,21 @@ export async function fetchAllSources(sources: Source[]): Promise<FetchResult> {
  * Used to preserve snapshot entries when their originating source fails on this poll,
  * instead of wrongly emitting removal events for every entry of the same tool.
  *
- * Cursor marketplace plugins are first-party when `repositoryUrl` points at
- * github.com/cursor/plugins, but they still come from `cursor-marketplace`.
- * Only `metadata.extra.builtin === true` entries come from `cursor-builtin-commands`.
+ * Grok Build marketplace plugins are first-party when `repositoryUrl` points at
+ * github.com/cursor/plugins (the repo URL did not move with the rename), but
+ * they still come from `grokbuild-marketplace`.
+ * Only `metadata.extra.builtin === true` entries come from `grokbuild-builtin-commands`.
  */
 export function ownerSourceId(entry: CatalogEntry): string {
-  if (entry.tool === 'claude-code') {
+  // Accept a pre-rename snapshot row so a missed canonicalize cannot orphan it.
+  const tool = (entry.tool as string) === 'cursor' ? 'grokbuild' : entry.tool
+  if (tool === 'claude-code') {
     if (entry.metadata.extra?.builtin === true) return 'claude-code-builtin'
     return 'anthropics/claude-plugins-official'
   }
-  if (entry.tool === 'cursor') {
-    if (entry.metadata.extra?.builtin === true) return 'cursor-builtin-commands'
-    return 'cursor-marketplace'
+  if (tool === 'grokbuild') {
+    if (entry.metadata.extra?.builtin === true) return 'grokbuild-builtin-commands'
+    return 'grokbuild-marketplace'
   }
   return 'unknown'
 }
@@ -154,7 +158,10 @@ async function main(): Promise<void> {
   console.log(`[poller] fetching from ${sources.length} source(s)`)
   const { entries: fetchedEntries, failedSourceIds } = await fetchAllSources(sources)
 
-  const prevSnapshot = await readSnapshot(PATHS.snapshot)
+  const loadedSnapshot = await readSnapshot(PATHS.snapshot)
+  // Fold a pre-rename snapshot (`cursor/...`) onto `grokbuild/...` before diffing
+  // so the rename is not committed as removals and additions.
+  const prevSnapshot = loadedSnapshot ? canonicalizeSnapshot(loadedSnapshot) : null
   const guarded = guardFetchedEntries(
     fetchedEntries,
     prevSnapshot?.entries ?? null,

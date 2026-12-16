@@ -10,10 +10,10 @@ Repository-specific guidance for `ai-tools-radar`.
 |---|---|---|
 | `ClaudePluginsSource` | Claude Code | GitHub API → `anthropics/claude-plugins-official` `marketplace.json` |
 | `ClaudeBuiltinSkillsSource` | Claude Code | npm registry → `cli.js` bundle parsing |
-| `CursorMarketplaceSource` | Cursor | `cursor.com/marketplace` → RSC payload parsing |
-| `CursorBuiltinCommandsSource` | Cursor | `cursor.com/changelog` → RSC payload parsing |
+| `GrokBuildMarketplaceSource` | Grok Build | `cursor.com/marketplace` → RSC payload parsing |
+| `GrokBuildBuiltinCommandsSource` | Grok Build | `cursor.com/changelog` → RSC payload parsing |
 
-Full design: `docs/superpowers/specs/2026-04-09-ai-tools-radar-design.md` (original) and `docs/superpowers/specs/2026-04-11-cursor-support-design.md` (Cursor extension). Start there before making non-trivial changes.
+Full design: `docs/superpowers/specs/2026-04-09-ai-tools-radar-design.md` (original) and `docs/superpowers/specs/2026-04-11-cursor-support-design.md` (Grok Build extension, originally Cursor). Start there before making non-trivial changes.
 
 ## Tech stack
 
@@ -64,13 +64,14 @@ A local poll writes real files under `state/`, `catalog/`, `digests/`. Review th
 
 ### Code style
 - TypeScript strict mode. No `any` unless justified in a comment.
-- `ClaudePluginsSource` reads `marketplace.json` via Octokit (single API call for all plugins — local + external). `ClaudeBuiltinSkillsSource` fetches the platform-specific native binary (`@anthropic-ai/claude-code-linux-x64`) from the npm registry — since claude-code 2.1.116 the wrapper no longer ships `cli.js`, but the JS source is embedded verbatim in the Bun-compiled binary. Both Cursor sources use `fetchHtml()` from `src/sources/http.ts` to parse `cursor.com` HTML pages.
+- `ClaudePluginsSource` reads `marketplace.json` via Octokit (single API call for all plugins — local + external). `ClaudeBuiltinSkillsSource` fetches the platform-specific native binary (`@anthropic-ai/claude-code-linux-x64`) from the npm registry — since claude-code 2.1.116 the wrapper no longer ships `cli.js`, but the JS source is embedded verbatim in the Bun-compiled binary. Both Grok Build sources use `fetchHtml()` from `src/sources/http.ts` to parse `cursor.com` HTML pages. The product was renamed from Cursor to Grok Build, but `cursor.com/marketplace`, `cursor.com/changelog`, and `github.com/cursor/plugins` still serve this catalog. Do not point the poller at `grok.com`.
 - Claude Code built-in skill extraction matches BOTH registration forms in the bundle: function-call (`fn({name:"..."`) and object-literal (`={type:"prompt",...,name:"..."}`). Each candidate is validated by `getPromptForCommand` proximity. Description extraction is bounded to the enclosing object literal via brace-balanced scanning (skipping string contents) so adjacent skill objects can't cross-contaminate. Skills whose description is an identifier reference (not statically resolvable) are filled via a small `BUILTIN_DESCRIPTION_FALLBACK` map.
-- Cursor built-in commands parser decodes `__next_f.push([1, "..."])` chunks → walks the RSC tree → picks each command's innermost enclosing `<p>`/`<li>`. Scans up to 20 changelog pages with an early stop after two consecutive empty/404 pages. Commands whose description self-declares removal (e.g. `"/X removed."`, `"/X is deprecated"`) are dropped; the check inspects ALL occurrences of a name, not just the first.
-- Cursor marketplace extraction parses `initialPlugins` from Next.js RSC payload. First-party detection: `repositoryUrl === github.com/cursor/plugins`.
+- Grok Build built-in commands parser decodes `__next_f.push([1, "..."])` chunks → walks the RSC tree → picks each command's innermost enclosing `<p>`/`<li>`. Scans up to 20 changelog pages with an early stop after two consecutive empty/404 pages. Commands whose description self-declares removal (e.g. `"/X removed."`, `"/X is deprecated"`) are dropped; the check inspects ALL occurrences of a name, not just the first.
+- Grok Build marketplace extraction parses `initialPlugins` from Next.js RSC payload. First-party detection: `repositoryUrl` starts with `https://github.com/cursor/plugins`.
 - Tests live under `poller/test/` and mirror the `src/` tree.
 - Site components prefer static `.astro` over client islands. Add islands only for the two interactive pieces (search, filter).
-- The site's canonical Claude Code catalog lives at `/`; `/claude-code/` is a meta-refresh redirect kept for bookmark continuity. Cursor lives at `/cursor/`. `ToolTabs.astro` links Claude Code → `/` (no extra hop) and Cursor → `/cursor/`.
+- The site's canonical Claude Code catalog lives at `/`; `/claude-code/` is a meta-refresh redirect kept for bookmark continuity. Grok Build lives at `/grokbuild/`. `/cursor/` redirects to `/grokbuild/`, and `/entries/cursor/...` redirects to `/entries/grokbuild/...`. `ToolTabs.astro` links Claude Code → `/` (no extra hop) and Grok Build → `/grokbuild/`.
+- The tool id is `grokbuild`. `state/events.jsonl` is append-only, so older lines still use `cursor/...` keys. `buildCatalog` maps those keys onto `grokbuild/...` so `first_seen_at` is preserved. Do not rewrite historical event lines or `digests/*.md` for the rename. `canonicalizeSnapshot` folds a legacy snapshot before diffing.
 - Built-in entries are identified by `metadata.extra.builtin === true`.
 - Entry detail routes use `[...id]` (rest param) because built-in IDs contain slashes (e.g. `builtin/simplify`).
 
@@ -89,6 +90,6 @@ The same fetch against the same snapshot must produce zero writes. Test this exp
 ## When in doubt
 
 - Re-read `docs/superpowers/specs/2026-04-09-ai-tools-radar-design.md` (original design).
-- Re-read `docs/superpowers/specs/2026-04-11-cursor-support-design.md` (Cursor extension).
+- Re-read `docs/superpowers/specs/2026-04-11-cursor-support-design.md` (Grok Build extension).
 - The original design's Section 9 (Error Handling) and Section 10 (Edge Cases) cover most decisions you'd otherwise have to reinvent.
 - If the design is wrong, update it before writing code. Do not let the code and the spec drift.

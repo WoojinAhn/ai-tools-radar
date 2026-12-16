@@ -9,6 +9,6 @@ export function formatDate(iso: string): string {
 
 export function displayTool(tool: string): string {
   if (tool === 'claude-code') return 'Claude Code'
-  if (tool === 'cursor') return 'Cursor'
+  if (tool === 'grokbuild' || tool === 'cursor') return 'Grok Build'
   return tool
 }

@@ -1,5 +1,7 @@
 # ai-tools-radar Implementation Plan
 
+> **Rename (2026-12-12):** Code samples below that use the tool id `cursor` record this original plan. The live tool id is `grokbuild` (Grok Build).
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Build a daily poller + static Astro catalog + per-change digests for the Claude Code plugin marketplace, runnable on GitHub Actions in the `ai-tools-radar` repository.

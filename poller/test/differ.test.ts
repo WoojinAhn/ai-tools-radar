@@ -113,12 +113,12 @@ describe('diff', () => {
   it('skips removal events for a tool when current fetch returned zero entries', () => {
     const prev = snapshot([
       entry({ id: 'a' }),
-      { ...entry({ id: 'x' }), tool: 'cursor' as const },
+      { ...entry({ id: 'x' }), tool: 'grokbuild' as const },
     ])
-    // Cursor returned nothing (transient failure), Claude Code returned its entry
+    // Grok Build returned nothing (transient failure), Claude Code returned its entry
     const curr = [entry({ id: 'a' })]
     const events = diff(prev, curr, FROZEN_TS)
-    // Should NOT emit 'removed' for cursor entry
+    // Should NOT emit 'removed' for the grokbuild entry
     expect(events).toEqual([])
   })
 })

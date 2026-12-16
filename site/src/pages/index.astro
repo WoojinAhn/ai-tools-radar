@@ -28,7 +28,7 @@ const { plugins, builtins } = entriesForTool('claude-code')
     <SortSelect client:visible />
   </div>
 
-  <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3" id="entry-grid">
+  <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 min-w-0" id="entry-grid">
     {plugins.map((entry) => <EntryCard entry={entry} latestFirstSeenAt={catalog.stats.latest_first_seen_at_by_tool['claude-code']} />)}
   </div>
 
@@ -38,7 +38,7 @@ const { plugins, builtins } = entriesForTool('claude-code')
       <p class="text-neutral-400 mb-8">
         {builtins.length} skills embedded in the Claude Code CLI binary.
       </p>
-      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3" id="builtin-grid">
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 min-w-0" id="builtin-grid">
         {builtins.map((entry) => <EntryCard entry={entry} latestFirstSeenAt={catalog.stats.latest_first_seen_at_by_tool['claude-code']} />)}
       </div>
     </section>

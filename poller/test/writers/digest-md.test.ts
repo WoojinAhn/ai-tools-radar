@@ -45,6 +45,35 @@ describe('renderDigest', () => {
     expect(md).toContain('## Updated (0)\n\n_(none)_')
   })
 
+  it('labels grokbuild entries as Grok Build and keeps the upstream source url', () => {
+    const events: Event[] = [
+      {
+        ts: '2026-12-12T00:00:00.000Z',
+        type: 'added',
+        key: 'grokbuild/first-party/builtin/review',
+        entry: entry('builtin/review', {
+          tool: 'grokbuild',
+          name: '/review',
+          description: 'Review the current diff.',
+          source_url: 'https://cursor.com/changelog',
+        }),
+      },
+      {
+        ts: '2026-12-12T00:00:00.000Z',
+        type: 'removed',
+        key: 'grokbuild/third-party/old',
+        previous: {
+          ...entry('old', { tool: 'grokbuild', name: 'Old Plugin' }),
+          // Historical rows used the old tool id. New digests still label them Grok Build.
+          tool: 'cursor' as CatalogEntry['tool'],
+        },
+      },
+    ]
+    const md = renderDigest(events, '2026-12-12')
+    expect(md).toContain('**Grok Build · first-party · [/review](https://cursor.com/changelog)**')
+    expect(md).toContain('**Grok Build · first-party · Old Plugin**')
+  })
+
   it('links added entries with their source_url', () => {
     const events: Event[] = [
       {

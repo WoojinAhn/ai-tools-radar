@@ -1,9 +1,12 @@
-// poller/src/sources/cursor-marketplace.ts
+// poller/src/sources/grokbuild-marketplace.ts
 import { fetchHtml } from './http.js'
 import type { CatalogEntry, Source } from './types.js'
 
+// The marketplace is still hosted at cursor.com. grok.com/marketplace is a
+// different catalog and does not serve these plugins.
 const MARKETPLACE_URL = 'https://cursor.com/marketplace'
-const CURSOR_FIRST_PARTY_PREFIX = 'https://github.com/cursor/plugins'
+/** First-party plugins still publish from github.com/cursor/plugins. */
+const FIRST_PARTY_REPOSITORY_PREFIX = 'https://github.com/cursor/plugins'
 
 /**
  * Regex to extract individual plugin objects from the RSC payload.
@@ -31,7 +34,7 @@ export function parseMarketplace(html: string): CatalogEntry[] {
     if (seen.has(name)) continue
     seen.add(name)
 
-    const kind = repositoryUrl.startsWith(CURSOR_FIRST_PARTY_PREFIX)
+    const kind = repositoryUrl.startsWith(FIRST_PARTY_REPOSITORY_PREFIX)
       ? 'first-party' as const
       : 'third-party' as const
 
@@ -46,7 +49,7 @@ export function parseMarketplace(html: string): CatalogEntry[] {
     const description = rawDescription.replace(/\\n/g, '\n')
 
     entries.push({
-      tool: 'cursor',
+      tool: 'grokbuild',
       kind,
       id: name,
       name: displayName,
@@ -62,17 +65,17 @@ export function parseMarketplace(html: string): CatalogEntry[] {
   return entries
 }
 
-export class CursorMarketplaceSource implements Source {
-  readonly tool = 'cursor' as const
-  readonly id = 'cursor-marketplace'
+export class GrokBuildMarketplaceSource implements Source {
+  readonly tool = 'grokbuild' as const
+  readonly id = 'grokbuild-marketplace'
 
   async fetch(): Promise<CatalogEntry[]> {
     // Failures must propagate. Returning [] makes main.ts treat the source as
     // healthy and drop every prior marketplace entry from the snapshot.
-    console.log('[cursor-marketplace] fetching marketplace page')
+    console.log('[grokbuild-marketplace] fetching marketplace page')
     const html = await fetchHtml(MARKETPLACE_URL)
     const entries = parseMarketplace(html)
-    console.log(`[cursor-marketplace] found ${entries.length} plugins`)
+    console.log(`[grokbuild-marketplace] found ${entries.length} plugins`)
     return entries
   }
 }

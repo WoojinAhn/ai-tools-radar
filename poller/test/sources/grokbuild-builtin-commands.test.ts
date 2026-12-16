@@ -1,10 +1,10 @@
-// poller/test/sources/cursor-builtin-commands.test.ts
+// poller/test/sources/grokbuild-builtin-commands.test.ts
 import { describe, it, expect } from 'vitest'
 import {
   parseCommands,
   fetchAllPages,
   isSelfDeclaredRemoval,
-} from '../../src/sources/cursor-builtin-commands.js'
+} from '../../src/sources/grokbuild-builtin-commands.js'
 
 describe('parseCommands', () => {
   it('extracts command from RSC payload pattern', () => {
@@ -13,7 +13,7 @@ describe('parseCommands', () => {
 
     expect(entries).toHaveLength(1)
     expect(entries[0]).toMatchObject({
-      tool: 'cursor',
+      tool: 'grokbuild',
       kind: 'first-party',
       id: 'builtin/worktree',
       name: '/worktree',

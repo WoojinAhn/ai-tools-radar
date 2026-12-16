@@ -11,7 +11,7 @@ const { activeTool } = Astro.props
 // existing bookmarks. Link directly to `/` to avoid an extra navigation hop.
 const tabs: { tool: ToolId; label: string; href: string }[] = [
   { tool: 'claude-code', label: 'Claude Code', href: import.meta.env.BASE_URL },
-  { tool: 'cursor', label: 'Cursor', href: `${import.meta.env.BASE_URL}/cursor/` },
+  { tool: 'grokbuild', label: 'Grok Build', href: `${import.meta.env.BASE_URL}/grokbuild/` },
 ]
 ---
 

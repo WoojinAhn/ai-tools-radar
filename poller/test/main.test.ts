@@ -39,7 +39,7 @@ describe('fetchAllSources', () => {
     const sources: Source[] = [
       ok('source-a', [entry('claude-code', 'a1'), entry('claude-code', 'a2')]),
       fail('source-b'),
-      ok('source-c', [entry('cursor', 'c1')], 'cursor'),
+      ok('source-c', [entry('grokbuild', 'c1')], 'grokbuild'),
     ]
     const { entries, failedSourceIds } = await fetchAllSources(sources)
     expect(entries.map((e) => e.id).sort()).toEqual(['a1', 'a2', 'c1'])
@@ -58,8 +58,8 @@ describe('fetchAllSources', () => {
   })
 
   it('does not short-circuit — every source is tried even after one fails', async () => {
-    const cFetch = vi.fn(async () => [entry('cursor', 'c1')])
-    const sources: Source[] = [fail('source-a'), { tool: 'cursor', id: 'source-c', fetch: cFetch }]
+    const cFetch = vi.fn(async () => [entry('grokbuild', 'c1')])
+    const sources: Source[] = [fail('source-a'), { tool: 'grokbuild', id: 'source-c', fetch: cFetch }]
     await fetchAllSources(sources)
     expect(cFetch).toHaveBeenCalledOnce()
   })
@@ -76,14 +76,14 @@ describe('ownerSourceId', () => {
     )
   })
 
-  it('attributes cursor built-in commands to cursor-builtin-commands', () => {
-    expect(ownerSourceId(entry('cursor', 'builtin/review', { builtin: true }))).toBe('cursor-builtin-commands')
+  it('attributes grokbuild built-in commands to grokbuild-builtin-commands', () => {
+    expect(ownerSourceId(entry('grokbuild', 'builtin/review', { builtin: true }))).toBe('grokbuild-builtin-commands')
   })
 
-  it('attributes cursor marketplace plugins to cursor-marketplace, including first-party', () => {
+  it('attributes grokbuild marketplace plugins to grokbuild-marketplace, including first-party', () => {
     // First-party marketplace plugins (github.com/cursor/plugins) are not built-in commands.
-    expect(ownerSourceId(entry('cursor', 'perigon', { kind: 'first-party' }))).toBe('cursor-marketplace')
-    expect(ownerSourceId(entry('cursor', 'stripe', { kind: 'third-party' }))).toBe('cursor-marketplace')
+    expect(ownerSourceId(entry('grokbuild', 'perigon', { kind: 'first-party' }))).toBe('grokbuild-marketplace')
+    expect(ownerSourceId(entry('grokbuild', 'stripe', { kind: 'third-party' }))).toBe('grokbuild-marketplace')
   })
 })
 
@@ -122,29 +122,29 @@ describe('guardFetchedEntries', () => {
     return map
   }
 
-  const stripe = entry('cursor', 'stripe', { kind: 'third-party' })
-  const perigon = entry('cursor', 'perigon', { kind: 'first-party' })
-  const builtin = entry('cursor', 'builtin/review', { builtin: true })
+  const stripe = entry('grokbuild', 'stripe', { kind: 'third-party' })
+  const perigon = entry('grokbuild', 'perigon', { kind: 'first-party' })
+  const builtin = entry('grokbuild', 'builtin/review', { builtin: true })
   const claude = entry('claude-code', 'autofix-bot', { kind: 'third-party' })
 
   it('preserves marketplace plugins when that source returns nothing', () => {
     const prev = snap([stripe, perigon, claude])
     const { entries, failedSourceIds } = guardFetchedEntries([claude], prev, new Set())
-    expect([...failedSourceIds]).toEqual(['cursor-marketplace'])
+    expect([...failedSourceIds]).toEqual(['grokbuild-marketplace'])
     expect(entries.map((e) => e.id).sort()).toEqual(['autofix-bot', 'perigon', 'stripe'])
   })
 
   it('preserves built-in commands without resurrecting marketplace plugins', () => {
     const prev = snap([stripe, perigon, builtin])
-    const refreshed = entry('cursor', 'stripe', { kind: 'third-party' })
-    const stillThere = entry('cursor', 'perigon', { kind: 'first-party' })
+    const refreshed = entry('grokbuild', 'stripe', { kind: 'third-party' })
+    const stillThere = entry('grokbuild', 'perigon', { kind: 'first-party' })
     const { entries, failedSourceIds } = guardFetchedEntries([refreshed, stillThere], prev, new Set())
-    expect([...failedSourceIds]).toEqual(['cursor-builtin-commands'])
+    expect([...failedSourceIds]).toEqual(['grokbuild-builtin-commands'])
     expect(entries.map((e) => e.id).sort()).toEqual(['builtin/review', 'perigon', 'stripe'])
   })
 
   it('does not preserve a genuine single-plugin removal', () => {
-    const paddle = entry('cursor', 'paddle', { kind: 'third-party' })
+    const paddle = entry('grokbuild', 'paddle', { kind: 'third-party' })
     const prev = snap([stripe, paddle])
     const { entries, failedSourceIds } = guardFetchedEntries([stripe], prev, new Set())
     expect(failedSourceIds.size).toBe(0)
@@ -156,9 +156,9 @@ describe('guardFetchedEntries', () => {
     const { entries, failedSourceIds } = guardFetchedEntries(
       [builtin],
       prev,
-      new Set(['cursor-marketplace']),
+      new Set(['grokbuild-marketplace']),
     )
-    expect(failedSourceIds.has('cursor-marketplace')).toBe(true)
+    expect(failedSourceIds.has('grokbuild-marketplace')).toBe(true)
     expect(entries.map((e) => e.id).sort()).toEqual(['builtin/review', 'perigon', 'stripe'])
   })
 
@@ -175,7 +175,7 @@ describe('guardFetchedEntries', () => {
     expect(result.failedSourceIds.size).toBe(0)
   })
 
-  it('does not wipe cursor rows or emit removals when the whole tool comes back empty', () => {
+  it('does not wipe grokbuild rows or emit removals when the whole tool comes back empty', () => {
     const prevEntries = snap([stripe, perigon, claude])
     const prev: SnapshotFile = {
       schema_version: 1,

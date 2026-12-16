@@ -1,7 +1,9 @@
-// poller/src/sources/cursor-builtin-commands.ts
+// poller/src/sources/grokbuild-builtin-commands.ts
 import { fetchHtml } from './http.js'
 import type { CatalogEntry, Source } from './types.js'
 
+// The changelog is still hosted at cursor.com. grok.com/changelog redirects to
+// Grok product release notes and does not list these commands.
 const CHANGELOG_BASE = 'https://cursor.com/changelog'
 const MAX_PAGE = 20
 /** Stop fetching after this many consecutive pages yield zero commands. */
@@ -143,7 +145,7 @@ export function isSelfDeclaredRemoval(commandName: string, description: string |
 }
 
 /**
- * Parse Cursor built-in commands from one HTML page (or multiple pages joined).
+ * Parse Grok Build built-in commands from one HTML page (or multiple pages joined).
  * Exported for testing.
  */
 export function parseCommands(html: string): CatalogEntry[] {
@@ -195,7 +197,7 @@ export function parseCommands(html: string): CatalogEntry[] {
     const description = conts[0]?.text
 
     entries.push({
-      tool: 'cursor',
+      tool: 'grokbuild',
       kind: 'first-party',
       id: `builtin/${commandName.slice(1)}`,
       name: commandName,
@@ -218,7 +220,7 @@ function is404Error(err: unknown): boolean {
  * Page-by-page fetch loop. Exported for testing so the fetcher can be stubbed.
  *
  * Stops early when `MAX_CONSECUTIVE_EMPTY_PAGES` consecutive pages either:
- *   - return HTTP 404 (Cursor's pagination ends), or
+ *   - return HTTP 404 (changelog pagination ends), or
  *   - yield zero commands when parsed.
  *
  * Non-404 errors propagate to the caller.
@@ -240,7 +242,7 @@ export async function fetchAllPages(
         consecutiveEmpty++
         if (consecutiveEmpty >= MAX_CONSECUTIVE_EMPTY_PAGES) {
           console.log(
-            `[cursor-builtin-commands] reached end of pagination at page ${p} (404 x ${consecutiveEmpty})`,
+            `[grokbuild-builtin-commands] reached end of pagination at page ${p} (404 x ${consecutiveEmpty})`,
           )
           break
         }
@@ -254,7 +256,7 @@ export async function fetchAllPages(
       consecutiveEmpty++
       if (consecutiveEmpty >= MAX_CONSECUTIVE_EMPTY_PAGES) {
         console.log(
-          `[cursor-builtin-commands] stopping at page ${p} (${consecutiveEmpty} consecutive empty pages)`,
+          `[grokbuild-builtin-commands] stopping at page ${p} (${consecutiveEmpty} consecutive empty pages)`,
         )
         break
       }
@@ -272,17 +274,17 @@ export async function fetchAllPages(
   return merged
 }
 
-export class CursorBuiltinCommandsSource implements Source {
-  readonly tool = 'cursor' as const
-  readonly id = 'cursor-builtin-commands'
+export class GrokBuildBuiltinCommandsSource implements Source {
+  readonly tool = 'grokbuild' as const
+  readonly id = 'grokbuild-builtin-commands'
 
   async fetch(): Promise<CatalogEntry[]> {
     // Failures must propagate. 404s are handled inside fetchAllPages (end of
     // pagination) and are not source failures. Returning [] on a real error
     // makes main.ts drop every prior built-in command from the snapshot.
-    console.log('[cursor-builtin-commands] fetching changelog pages')
+    console.log('[grokbuild-builtin-commands] fetching changelog pages')
     const entries = await fetchAllPages()
-    console.log(`[cursor-builtin-commands] found ${entries.length} built-in commands`)
+    console.log(`[grokbuild-builtin-commands] found ${entries.length} built-in commands`)
     return entries
   }
 }
