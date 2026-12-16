@@ -1,7 +1,257 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T18:48:16.456Z",
+  "generated_at": "2026-12-16T11:16:46.964Z",
   "entries": [
+    {
+      "tool": "grokbuild",
+      "kind": "third-party",
+      "id": "ctxcloud",
+      "name": "CtxCloud",
+      "description": "Connect Cursor to CtxCloud (ctxcloud.ai). CtxCloud is the accepted book of context your MCP-connected AI agents share. Agents propose changes; a person accepts.",
+      "source_url": "https://github.com/runbyte-software/ctxcloud-plugin",
+      "metadata": {
+        "extra": {
+          "displayName": "CtxCloud",
+          "tags": [],
+          "stars": 0
+        }
+      },
+      "first_seen_at": "2026-12-16T11:16:46.964Z",
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "blotato",
+      "name": "Blotato",
+      "description": "Blotato helps creators, marketers, and businesses manage their social media. In one conversation, organize a week of scheduled posts, coordinate publishing schedules across connected social accounts, and review publishing status.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Blotato",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-16T11:16:46.964Z",
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "third-party",
+      "id": "akta-pro",
+      "name": "akta.pro",
+      "description": "Company data, news and signals for agents. Free credits on signup, top-ups from $1.",
+      "source_url": "https://github.com/akta-pro/plugin-cursor",
+      "metadata": {
+        "extra": {
+          "displayName": "akta.pro",
+          "tags": [],
+          "stars": 0
+        }
+      },
+      "first_seen_at": "2026-12-16T11:16:46.964Z",
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "third-party",
+      "id": "jerry-insurance",
+      "name": "Jerry",
+      "description": "Get and compare car, home and renters insurance quotes from 100+ insurers, then finish buying in the Jerry app.",
+      "source_url": "https://github.com/getjerry/jerry-mcp-plugin",
+      "metadata": {
+        "extra": {
+          "displayName": "Jerry",
+          "tags": [],
+          "stars": 0
+        }
+      },
+      "first_seen_at": "2026-12-16T11:16:46.964Z",
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "third-party",
+      "id": "planbase",
+      "name": "Planbase",
+      "description": "Connect Planbase to onboard, manage and pay your healthcare workforce directly from Cursor.",
+      "source_url": "https://github.com/planbase-dev/cursor-plugin",
+      "metadata": {
+        "extra": {
+          "displayName": "Planbase",
+          "tags": [],
+          "stars": 0
+        }
+      },
+      "first_seen_at": "2026-12-16T11:16:46.964Z",
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "everyn",
+      "name": "Everyn",
+      "description": "Run AI workflows across entire datasets from Cursor. Use Everyn to enrich, classify, research, and transform CSV rows, monitor runs, and export structured results.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Everyn",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-16T11:16:46.964Z",
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "memoring",
+      "name": "MemoRing",
+      "description": "Search the meetings, conversations and voice memos recorded with your MemoRing smart ring: transcripts, summaries, follow-ups and saved memories. Read-only. Sign in with your MemoMind account.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "MemoRing",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-16T11:16:46.964Z",
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "third-party",
+      "id": "unify",
+      "name": "unify",
+      "description": "Run Unify's GTM agent from Cursor — build company and people lists, enrich emails and phone numbers, and launch sequences and tasks.",
+      "source_url": "https://github.com/unifygtm/agent-plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "unify",
+          "tags": [],
+          "stars": 0
+        }
+      },
+      "first_seen_at": "2026-12-16T11:16:46.964Z",
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "third-party",
+      "id": "sabq-news",
+      "name": "Sabq News (صحيفة سبق)",
+      "description": "Read-only access to Sabq (صحيفة سبق) news: search, latest and breaking news, sections, articles, and public service guides, via Sabq's public MCP server.",
+      "source_url": "https://github.com/sabq4org/sabq-news-plugin",
+      "metadata": {
+        "extra": {
+          "displayName": "Sabq News (صحيفة سبق)",
+          "tags": [],
+          "stars": 0
+        }
+      },
+      "first_seen_at": "2026-12-16T11:16:46.964Z",
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "moneycoach",
+      "name": "MoneyCoach",
+      "description": "Securely connect your bank accounts in the EU and US with MoneyCoach. Ask about your own spending, bills, budgets, savings goals and net worth through 12 read-only tools.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "MoneyCoach",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-16T11:16:46.964Z",
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "3gpp-scout",
+      "name": "3GPP Scout",
+      "description": "Search 3GPP specifications, TDocs and meeting decisions, with spec number, version and clause on every excerpt. Follow a spec or topic and read its updates.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "3GPP Scout",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-16T11:16:46.964Z",
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "third-party",
+      "id": "beautiful-ai-v2",
+      "name": "Beautiful.ai",
+      "description": "The Beautiful.ai plugin builds and edits presentations with you, in the chat. Describe what you need and get a designed deck in your workspace, on your Brand Kit. Then keep going on that deck or any you already have: rewrite, add or redesign slides, generate images, restructure. It checks how each slide renders and fixes what looks wrong. Export to PDF or PowerPoint, share, or open it in the editor. Sign in with your Beautiful.ai account on first connect.",
+      "source_url": "https://github.com/beautifulai/grok-plugin",
+      "metadata": {
+        "extra": {
+          "displayName": "Beautiful.ai",
+          "tags": [],
+          "stars": 0
+        }
+      },
+      "first_seen_at": "2026-12-16T11:16:46.964Z",
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "third-party",
+      "id": "tickertiles",
+      "name": "TickerTiles",
+      "description": "Why a US stock moved and how much of the move was the market, its sector or the company, technicals as of the last close, and your own TickerTiles watchlists and dashboards, built by asking. No prices in chat, no trading.",
+      "source_url": "https://github.com/tickertiles/tickertiles-mcp",
+      "metadata": {
+        "extra": {
+          "displayName": "TickerTiles",
+          "tags": [],
+          "stars": 0
+        }
+      },
+      "first_seen_at": "2026-12-16T11:16:46.964Z",
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "third-party",
+      "id": "logsblox",
+      "name": "Logsblox",
+      "description": "Access Logsblox projects and immutable application logs.",
+      "source_url": "https://github.com/logsblox/lbx-plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Logsblox",
+          "tags": [],
+          "stars": 0
+        }
+      },
+      "first_seen_at": "2026-12-16T11:16:46.964Z",
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "third-party",
+      "id": "flopinio",
+      "name": "Flopinio",
+      "description": "Find client-work context in Flopinio and manage requests, projects, tasks, notes, decisions, time, and invoices through scoped tools and approval-aware actions.",
+      "source_url": "https://github.com/raidum/flopinio-plugin",
+      "metadata": {
+        "extra": {
+          "displayName": "Flopinio",
+          "tags": [],
+          "stars": 0
+        }
+      },
+      "first_seen_at": "2026-12-16T11:16:46.964Z",
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
+    },
     {
       "tool": "grokbuild",
       "kind": "third-party",
@@ -137,7 +387,7 @@
       "kind": "first-party",
       "id": "zendesk",
       "name": "Zendesk",
-      "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions.",
+      "description": "Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions. To use this plugin, please enroll in the Zendesk Bridge from Zendesk Admin Center \\u003e AI \\u003e External AI. Read the announcement https://support.zendesk.com/hc/en-us/articles/11485591370650.",
       "source_url": "https://github.com/cursor/plugins",
       "metadata": {
         "extra": {
@@ -146,7 +396,7 @@
         }
       },
       "first_seen_at": "2026-12-15T18:48:16.456Z",
-      "last_updated_at": "2026-12-15T18:48:16.456Z"
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
     },
     {
       "tool": "grokbuild",
@@ -2608,7 +2858,7 @@
         "extra": {
           "displayName": "NVIDIA BioNeMo Agent Toolkit",
           "tags": [],
-          "stars": 4465
+          "stars": 4474
         }
       },
       "first_seen_at": "2026-12-04T00:11:19.694Z",
@@ -2707,7 +2957,7 @@
         "extra": {
           "displayName": "Salesforce in Grok Bot",
           "tags": [],
-          "stars": 30
+          "stars": 34
         }
       },
       "first_seen_at": "2026-12-04T00:11:19.694Z",
@@ -2741,7 +2991,7 @@
         "extra": {
           "displayName": "NVIDIA DOCA",
           "tags": [],
-          "stars": 4465
+          "stars": 4474
         }
       },
       "first_seen_at": "2026-12-02T20:36:20.592Z",
@@ -2791,7 +3041,7 @@
         "extra": {
           "displayName": "NVIDIA TAO",
           "tags": [],
-          "stars": 4465
+          "stars": 4474
         }
       },
       "first_seen_at": "2026-12-01T14:53:20.385Z",
@@ -2808,7 +3058,7 @@
         "extra": {
           "displayName": "NVIDIA FLARE",
           "tags": [],
-          "stars": 4465
+          "stars": 4474
         }
       },
       "first_seen_at": "2026-12-01T14:53:20.385Z",
@@ -2874,7 +3124,7 @@
         "extra": {
           "displayName": "AWS Continuum",
           "tags": [],
-          "stars": 3821
+          "stars": 3829
         }
       },
       "first_seen_at": "2026-11-26T07:19:28.136Z",
@@ -2891,7 +3141,7 @@
         "extra": {
           "displayName": "AWS Context",
           "tags": [],
-          "stars": 3821
+          "stars": 3829
         }
       },
       "first_seen_at": "2026-11-26T07:19:28.136Z",
@@ -2925,7 +3175,7 @@
         "extra": {
           "displayName": "AWS Startup Advisor",
           "tags": [],
-          "stars": 3821
+          "stars": 3829
         }
       },
       "first_seen_at": "2026-11-26T07:19:28.136Z",
@@ -2942,7 +3192,7 @@
         "extra": {
           "displayName": "AWS Agents for DevSecOps",
           "tags": [],
-          "stars": 3821
+          "stars": 3829
         }
       },
       "first_seen_at": "2026-11-26T07:19:28.136Z",
@@ -3303,7 +3553,7 @@
         "extra": {
           "displayName": "vidIQ",
           "tags": [],
-          "stars": 20
+          "stars": 21
         }
       },
       "first_seen_at": "2026-11-18T06:24:30.517Z",
@@ -3370,7 +3620,7 @@
         "extra": {
           "displayName": "Obsidian",
           "tags": [],
-          "stars": 58919
+          "stars": 58999
         }
       },
       "first_seen_at": "2026-11-18T06:24:30.517Z",
@@ -3468,7 +3718,7 @@
         "extra": {
           "displayName": "Expo",
           "tags": [],
-          "stars": 4411
+          "stars": 4412
         }
       },
       "first_seen_at": "2026-11-17T07:00:17.144Z",
@@ -3520,7 +3770,7 @@
         "extra": {
           "category": "development",
           "author_email": "ospo@sap.com",
-          "stars": 163
+          "stars": 164
         }
       },
       "first_seen_at": "2026-11-14T05:26:11.194Z",
@@ -4599,7 +4849,7 @@
         "extra": {
           "displayName": "Motion",
           "tags": [],
-          "stars": 169
+          "stars": 171
         }
       },
       "first_seen_at": "2026-10-13T05:55:46.011Z",
@@ -4616,7 +4866,7 @@
         "extra": {
           "displayName": "21st.dev",
           "tags": [],
-          "stars": 7054
+          "stars": 7063
         }
       },
       "first_seen_at": "2026-10-13T05:55:46.011Z",
@@ -4874,7 +5124,7 @@
           "tags": [
             "context7"
           ],
-          "stars": 66460
+          "stars": 66491
         }
       },
       "first_seen_at": "2026-10-10T04:52:10.341Z",
@@ -5010,7 +5260,7 @@
         "extra": {
           "displayName": "Impeccable",
           "tags": [],
-          "stars": 126870
+          "stars": 127121
         }
       },
       "first_seen_at": "2026-10-09T05:06:29.137Z",
@@ -5078,7 +5328,7 @@
         "extra": {
           "displayName": "Make",
           "tags": [],
-          "stars": 188
+          "stars": 191
         }
       },
       "first_seen_at": "2026-10-08T05:03:24.819Z",
@@ -5449,7 +5699,7 @@
         "extra": {
           "displayName": "Docker",
           "tags": [],
-          "stars": 684
+          "stars": 686
         }
       },
       "first_seen_at": "2026-10-02T04:36:09.028Z",
@@ -6007,7 +6257,7 @@
         "extra": {
           "displayName": "Refero",
           "tags": [],
-          "stars": 394
+          "stars": 395
         }
       },
       "first_seen_at": "2026-09-24T03:40:59.438Z",
@@ -6933,7 +7183,7 @@
         "extra": {
           "displayName": "Pascal",
           "tags": [],
-          "stars": 26240
+          "stars": 26253
         }
       },
       "first_seen_at": "2026-09-13T03:46:31.994Z",
@@ -7019,7 +7269,7 @@
         "extra": {
           "displayName": "Dart and Flutter",
           "tags": [],
-          "stars": 3252
+          "stars": 3254
         }
       },
       "first_seen_at": "2026-09-12T03:39:07.523Z",
@@ -7259,7 +7509,7 @@
         "extra": {
           "displayName": "ElevenLabs",
           "tags": [],
-          "stars": 13
+          "stars": 15
         }
       },
       "first_seen_at": "2026-09-08T03:34:17.625Z",
@@ -7446,7 +7696,7 @@
         "extra": {
           "displayName": "Antom",
           "tags": [],
-          "stars": 505
+          "stars": 525
         }
       },
       "first_seen_at": "2026-09-05T03:28:26.653Z",
@@ -7734,7 +7984,7 @@
         "extra": {
           "displayName": "Supermemory",
           "tags": [],
-          "stars": 38
+          "stars": 39
         }
       },
       "first_seen_at": "2026-09-01T04:05:19.080Z",
@@ -8429,7 +8679,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 746
+          "stars": 747
         }
       },
       "first_seen_at": "2026-08-25T01:19:50.171Z",
@@ -8480,7 +8730,7 @@
         "extra": {
           "displayName": "Treg",
           "tags": [],
-          "stars": 10951
+          "stars": 10979
         }
       },
       "first_seen_at": "2026-08-25T01:19:50.171Z",
@@ -8497,7 +8747,7 @@
         "extra": {
           "displayName": "Superdesign",
           "tags": [],
-          "stars": 1156
+          "stars": 1160
         }
       },
       "first_seen_at": "2026-08-25T01:19:50.171Z",
@@ -8548,7 +8798,7 @@
         "extra": {
           "displayName": "Chrome Devtools for Agents",
           "tags": [],
-          "stars": 63727
+          "stars": 63777
         }
       },
       "first_seen_at": "2026-08-25T01:19:50.171Z",
@@ -8786,7 +9036,7 @@
       "metadata": {
         "extra": {
           "category": "design",
-          "stars": 1156
+          "stars": 1160
         }
       },
       "first_seen_at": "2026-08-12T02:03:49.836Z",
@@ -8871,7 +9121,7 @@
       "metadata": {
         "extra": {
           "category": "database",
-          "stars": 215
+          "stars": 216
         }
       },
       "first_seen_at": "2026-08-11T01:51:34.753Z",
@@ -8888,7 +9138,7 @@
         "extra": {
           "displayName": "MongoDB Atlas",
           "tags": [],
-          "stars": 215
+          "stars": 216
         }
       },
       "first_seen_at": "2026-08-11T01:51:34.753Z",
@@ -8987,7 +9237,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 1666
+          "stars": 1694
         }
       },
       "first_seen_at": "2026-08-08T01:45:10.492Z",
@@ -9138,7 +9388,7 @@
         "extra": {
           "displayName": "Link",
           "tags": [],
-          "stars": 950
+          "stars": 951
         }
       },
       "first_seen_at": "2026-08-08T01:45:10.492Z",
@@ -9540,7 +9790,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 348057
+          "stars": 348938
         }
       },
       "first_seen_at": "2026-07-28T02:39:54.208Z",
@@ -9611,7 +9861,7 @@
         "extra": {
           "displayName": "Nvidia Skills",
           "tags": [],
-          "stars": 4465
+          "stars": 4474
         }
       },
       "first_seen_at": "2026-07-24T02:48:10.841Z",
@@ -9645,7 +9895,7 @@
         "extra": {
           "displayName": "React Doctor",
           "tags": [],
-          "stars": 15322
+          "stars": 15326
         }
       },
       "first_seen_at": "2026-07-24T02:48:10.841Z",
@@ -9825,7 +10075,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 30816
+          "stars": 30895
         }
       },
       "first_seen_at": "2026-07-22T02:47:23.787Z",
@@ -10004,7 +10254,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 538
+          "stars": 539
         }
       },
       "first_seen_at": "2026-07-17T02:47:05.468Z",
@@ -10038,7 +10288,7 @@
         "extra": {
           "displayName": "AMD",
           "tags": [],
-          "stars": 538
+          "stars": 539
         }
       },
       "first_seen_at": "2026-07-17T02:47:05.468Z",
@@ -10055,7 +10305,7 @@
         "extra": {
           "displayName": "Mem0",
           "tags": [],
-          "stars": 70529
+          "stars": 70572
         }
       },
       "first_seen_at": "2026-07-17T02:47:05.468Z",
@@ -10074,7 +10324,7 @@
         "extra": {
           "category": "development",
           "author_email": "open-source@confident-ai.com",
-          "stars": 20262
+          "stars": 20279
         }
       },
       "first_seen_at": "2026-07-16T02:44:24.966Z",
@@ -10533,7 +10783,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 2174
+          "stars": 2179
         }
       },
       "first_seen_at": "2026-06-27T03:38:15.654Z",
@@ -10588,7 +10838,7 @@
         "extra": {
           "displayName": "Railway",
           "tags": [],
-          "stars": 348
+          "stars": 347
         }
       },
       "first_seen_at": "2026-06-26T03:55:41.099Z",
@@ -10642,7 +10892,7 @@
       "metadata": {
         "extra": {
           "category": "database",
-          "stars": 439
+          "stars": 441
         }
       },
       "first_seen_at": "2026-06-24T03:47:49.278Z",
@@ -10659,7 +10909,7 @@
         "extra": {
           "displayName": "HyperFrames by HeyGen",
           "tags": [],
-          "stars": 106367
+          "stars": 107756
         }
       },
       "first_seen_at": "2026-06-24T03:47:49.278Z",
@@ -10677,7 +10927,7 @@
       "metadata": {
         "extra": {
           "category": "monitoring",
-          "stars": 358
+          "stars": 359
         }
       },
       "first_seen_at": "2026-06-23T03:45:06.690Z",
@@ -10712,7 +10962,7 @@
         "extra": {
           "displayName": "Databricks",
           "tags": [],
-          "stars": 439
+          "stars": 441
         }
       },
       "first_seen_at": "2026-06-20T03:54:32.974Z",
@@ -10764,7 +11014,7 @@
         "extra": {
           "displayName": "Kraken",
           "tags": [],
-          "stars": 1015
+          "stars": 1030
         }
       },
       "first_seen_at": "2026-06-19T04:40:39.261Z",
@@ -10894,17 +11144,17 @@
       "kind": "third-party",
       "id": "aws-data-analytics",
       "name": "AWS Data Analytics",
-      "description": "$54",
+      "description": "$44",
       "source_url": "https://github.com/aws/agent-toolkit-for-aws",
       "metadata": {
         "extra": {
           "displayName": "AWS Data Analytics",
           "tags": [],
-          "stars": 3821
+          "stars": 3829
         }
       },
       "first_seen_at": "2026-06-19T04:40:39.261Z",
-      "last_updated_at": "2026-12-15T18:48:16.456Z"
+      "last_updated_at": "2026-12-16T11:16:46.964Z"
     },
     {
       "tool": "grokbuild",
@@ -10917,7 +11167,7 @@
         "extra": {
           "displayName": "AWS Core",
           "tags": [],
-          "stars": 3821
+          "stars": 3829
         }
       },
       "first_seen_at": "2026-06-19T04:40:39.261Z",
@@ -10934,7 +11184,7 @@
         "extra": {
           "displayName": "AWS Agents",
           "tags": [],
-          "stars": 3821
+          "stars": 3829
         }
       },
       "first_seen_at": "2026-06-19T04:40:39.261Z",
@@ -10986,7 +11236,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3821
+          "stars": 3829
         }
       },
       "first_seen_at": "2026-06-18T04:11:41.692Z",
@@ -11605,7 +11855,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3821
+          "stars": 3829
         }
       },
       "first_seen_at": "2026-06-02T04:11:24.309Z",
@@ -11623,7 +11873,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 4465
+          "stars": 4474
         }
       },
       "first_seen_at": "2026-06-02T04:11:24.309Z",
@@ -11828,7 +12078,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 144
+          "stars": 145
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -11936,7 +12186,7 @@
       "metadata": {
         "extra": {
           "category": "database",
-          "stars": 583
+          "stars": 584
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -11954,7 +12204,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 512
+          "stars": 513
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -12080,7 +12330,7 @@
       "metadata": {
         "extra": {
           "category": "design",
-          "stars": 106365
+          "stars": 107755
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -12134,7 +12384,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3251
+          "stars": 3257
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -12206,7 +12456,7 @@
       "metadata": {
         "extra": {
           "category": "design",
-          "stars": 81
+          "stars": 82
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -12260,7 +12510,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 43
+          "stars": 44
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -12295,7 +12545,7 @@
         "extra": {
           "displayName": "Modern Web Guidance",
           "tags": [],
-          "stars": 30817
+          "stars": 30895
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -12524,7 +12774,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3821
+          "stars": 3829
         }
       },
       "first_seen_at": "2026-05-08T03:22:20.638Z",
@@ -12542,7 +12792,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3821
+          "stars": 3829
         }
       },
       "first_seen_at": "2026-05-08T03:22:20.638Z",
@@ -12560,7 +12810,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3821
+          "stars": 3829
         }
       },
       "first_seen_at": "2026-05-08T03:22:20.638Z",
@@ -12841,7 +13091,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 1666
+          "stars": 1694
         }
       },
       "first_seen_at": "2026-05-02T02:53:31.805Z",
@@ -12859,7 +13109,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 10618
+          "stars": 10622
         }
       },
       "first_seen_at": "2026-05-02T02:53:31.805Z",
@@ -12914,7 +13164,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 151
+          "stars": 152
         }
       },
       "first_seen_at": "2026-05-02T02:53:31.805Z",
@@ -13337,7 +13587,7 @@
       "metadata": {
         "extra": {
           "category": "deployment",
-          "stars": 1715
+          "stars": 1716
         }
       },
       "first_seen_at": "2026-04-24T02:51:10.331Z",
@@ -13373,7 +13623,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 5335
+          "stars": 5339
         }
       },
       "first_seen_at": "2026-04-24T02:51:10.331Z",
@@ -13501,7 +13751,7 @@
           "tags": [
             "gsap"
           ],
-          "stars": 19991
+          "stars": 20020
         }
       },
       "first_seen_at": "2026-04-23T02:49:50.987Z",
@@ -13659,7 +13909,7 @@
         "extra": {
           "displayName": "shadcn/ui",
           "tags": [],
-          "stars": 130686
+          "stars": 130745
         }
       },
       "first_seen_at": "2026-04-21T16:31:24.516Z",
@@ -13695,7 +13945,7 @@
         "extra": {
           "displayName": "Azure",
           "tags": [],
-          "stars": 1715
+          "stars": 1716
         }
       },
       "first_seen_at": "2026-04-21T16:31:24.516Z",
@@ -13870,7 +14120,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 670
+          "stars": 671
         }
       },
       "first_seen_at": "2026-04-15T02:44:23.401Z",
@@ -14030,7 +14280,7 @@
       "metadata": {
         "extra": {
           "category": "deployment",
-          "stars": 3682
+          "stars": 3685
         }
       },
       "first_seen_at": "2026-04-11T02:30:29.084Z",
@@ -14251,7 +14501,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 1217
+          "stars": 1218
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -14302,7 +14552,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 11
+          "stars": 12
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -14354,7 +14604,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 63727
+          "stars": 63777
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -14511,7 +14761,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 253
+          "stars": 252
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -14663,7 +14913,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 4411
+          "stars": 4412
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -14745,7 +14995,7 @@
       "metadata": {
         "extra": {
           "category": "design",
-          "stars": 2635
+          "stars": 2637
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -14778,7 +15028,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 281
+          "stars": 282
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -14898,7 +15148,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 11505
+          "stars": 11512
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -15153,7 +15403,7 @@
       "metadata": {
         "extra": {
           "category": "database",
-          "stars": 215
+          "stars": 216
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -15474,7 +15724,7 @@
       "metadata": {
         "extra": {
           "category": "deployment",
-          "stars": 348
+          "stars": 347
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -15525,7 +15775,7 @@
       "source_url": "https://github.com/Digital-Process-Tools/claude-remember",
       "metadata": {
         "extra": {
-          "stars": 226
+          "stars": 227
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -15697,7 +15947,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 182
+          "stars": 183
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -15748,7 +15998,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 2135
+          "stars": 2137
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -15798,7 +16048,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 338373
+          "stars": 338913
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -15920,7 +16170,7 @@
       "metadata": {
         "extra": {
           "category": "deployment",
-          "stars": 371
+          "stars": 373
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -16121,7 +16371,7 @@
           "tags": [
             "shopify"
           ],
-          "stars": 670
+          "stars": 671
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -16156,7 +16406,7 @@
           "tags": [
             "dbt"
           ],
-          "stars": 791
+          "stars": 792
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -16318,7 +16568,7 @@
           "tags": [
             "mongodb"
           ],
-          "stars": 215
+          "stars": 216
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -16539,7 +16789,7 @@
           "tags": [
             "datadog"
           ],
-          "stars": 12
+          "stars": 13
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -16645,7 +16895,7 @@
         "extra": {
           "displayName": "Box",
           "tags": [],
-          "stars": 11
+          "stars": 12
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -16738,7 +16988,7 @@
         "extra": {
           "displayName": "tldraw",
           "tags": [],
-          "stars": 51872
+          "stars": 51883
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -16905,7 +17155,7 @@
           "tags": [
             "langfuse"
           ],
-          "stars": 358
+          "stars": 359
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -16944,7 +17194,7 @@
             "hugging",
             "huggingface"
           ],
-          "stars": 11505
+          "stars": 11512
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17042,7 +17292,7 @@
             "confluence",
             "loom"
           ],
-          "stars": 1217
+          "stars": 1218
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17132,7 +17382,7 @@
           "tags": [
             "superpowers"
           ],
-          "stars": 338375
+          "stars": 338915
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17149,7 +17399,7 @@
         "extra": {
           "displayName": "Compound Engineering",
           "tags": [],
-          "stars": 26460
+          "stars": 26465
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17201,7 +17451,7 @@
         "extra": {
           "displayName": "Slack",
           "tags": [],
-          "stars": 182
+          "stars": 183
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17239,7 +17489,7 @@
           "tags": [
             "figma"
           ],
-          "stars": 2635
+          "stars": 2637
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17316,7 +17566,7 @@
           "tags": [
             "vercel"
           ],
-          "stars": 371
+          "stars": 373
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17409,7 +17659,7 @@
           "tags": [
             "stripe"
           ],
-          "stars": 2135
+          "stars": 2137
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17428,7 +17678,7 @@
           "tags": [
             "cloudflare"
           ],
-          "stars": 3682
+          "stars": 3685
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17493,17 +17743,17 @@
     }
   ],
   "stats": {
-    "total": 1024,
+    "total": 1039,
     "by_tool": {
-      "grokbuild": 708,
+      "grokbuild": 723,
       "claude-code": 316
     },
     "by_kind": {
-      "third-party": 698,
-      "first-party": 326
+      "third-party": 708,
+      "first-party": 331
     },
     "latest_first_seen_at_by_tool": {
-      "grokbuild": "2026-12-15T18:48:16.456Z",
+      "grokbuild": "2026-12-16T11:16:46.964Z",
       "claude-code": "2026-11-14T05:26:11.194Z"
     }
   }
