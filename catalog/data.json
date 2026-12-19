@@ -1,7 +1,315 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T04:25:32.747Z",
+  "generated_at": "2026-12-19T04:19:09.709Z",
   "entries": [
+    {
+      "tool": "grokbuild",
+      "kind": "third-party",
+      "id": "findenergyrates",
+      "name": "findenergyrates",
+      "description": "Current US home electricity plans and rates from FindEnergyRates: find the utility for a ZIP, compare plans at your usage, check a rate you pay now, estimate a year of cost, and see the utility's price to compare. Read-only, no sign-in.",
+      "source_url": "https://github.com/bfabian69/findenergyrates-plugin",
+      "metadata": {
+        "extra": {
+          "displayName": "findenergyrates",
+          "tags": [],
+          "stars": 0
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "third-party",
+      "id": "transloadit",
+      "name": "Transloadit",
+      "description": "Process video, audio, images and documents with Transloadit: encode, resize, transcribe, convert and deliver files from the chat.",
+      "source_url": "https://github.com/transloadit/node-sdk",
+      "metadata": {
+        "extra": {
+          "displayName": "Transloadit",
+          "tags": [],
+          "stars": 73
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "third-party",
+      "id": "bugbug",
+      "name": "BugBug",
+      "description": "BugBug test automation workflows for AI agents",
+      "source_url": "https://github.com/bugbug-io/agent-plugin",
+      "metadata": {
+        "extra": {
+          "displayName": "BugBug",
+          "tags": [],
+          "stars": 4
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "third-party",
+      "id": "acquill-canadian-tax",
+      "name": "Acquill Canadian Tax",
+      "description": "Read-only Canadian tax research: CRA guidance, Canadian tax cases, Income Tax Act sections (current or as of a past date) and dated corporate rates for every province.",
+      "source_url": "https://github.com/Etchedy/acquill-canadian-tax",
+      "metadata": {
+        "extra": {
+          "displayName": "Acquill Canadian Tax",
+          "tags": [],
+          "stars": 0
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "wren",
+      "name": "Wren",
+      "description": "Wren gives Grok handwriting. Ask it to write a page for your notebook, draw a diagram, sketch a graph, or work through a problem step by step, and Wren puts it in your notes as real ink, the kind you can edit, move, and write on top of. It even handles Arabic handwriting, right to left, with the letters joined up properly. You connect your Wren account once, then you can create notes, find old ones, and keep everything organized from inside Grok. It works on iPad and on the web, and it is already listed in the official MCP Registry as ai.wrenapp/wren.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Wren",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "wonder-film",
+      "name": "Wonder",
+      "description": "Answers how-to questions about AI filmmaking from Learn on Wonder, the home of modern filmmaking. Ask how to direct an AI film shot by shot, keep characters consistent, make footage feel cinematic, or make anime, ads and trailers, and get the masterclass, session or Jam that covers it, with a link to watch it free on joinwonder.film. Read-only, no sign-in.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Wonder",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "upsmith",
+      "name": "UpSmith",
+      "description": "UpSmith runs AI agents for home-services shops (HVAC, plumbing, electrical). This plugin lets shop owners and staff use Grok to operate their UpSmith agents.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "UpSmith",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "traveldeals",
+      "name": "TravelDeals",
+      "description": "TravelDeals helps travelers decide where and when to stay using dated hotel price records. They can check a city's least expensive months, find destinations within a nightly budget, compare hotels on the same stay basis and find lower-priced check-in dates. Each result links to a TravelDeals price report. Travelers can check current prices and terms on the website. The app only reads published measurements. It cannot check availability, hold rooms, sign users up, book or take payment.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "TravelDeals",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "tenured",
+      "name": "Tenured",
+      "description": "Tenured gives AI agents current, cited lessons and practitioner playbooks across product, design, marketing, sales, engineering, and video.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Tenured",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "realanalytica",
+      "name": "RealAnalytica",
+      "description": "Connect to RealAnalytica with OAuth. Search and manage contacts and transactions, work with tasks, notes, lists and sequences, and use communications and Atlas tools according to the permissions you grant. Available tools depend on your account and selected permissions.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "RealAnalytica",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "open-academy",
+      "name": "Open Academy",
+      "description": "Open Academy is a free, open-source MCP for learning. Connect it to your AI chat and ask it to teach any subject. It checks what you already know, teaches step by step, and brings reviews back so what you learn sticks. You can study a ready-made course or build one from a textbook or your notes.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Open Academy",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "mindmention",
+      "name": "MindMention",
+      "description": "MindMention helps brands and marketing agencies monitor AI search visibility, analyze competitor mentions and citations, audit websites, and discover opportunities to improve their AEO and GEO strategies. Its MCP server gives authenticated users access to their brand data and research workflows.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "MindMention",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "liftplan",
+      "name": "LiftPlan",
+      "description": "LiftPlan is a strength training log. Connect your account to read your workouts, track estimated 1RM and volume, log sessions and build training plans by chatting.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "LiftPlan",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "gestaoclick",
+      "name": "GestãoClick",
+      "description": "Ask about your GestãoClick ERP data in plain language: customers, products and stock, sales, quotes, service orders, purchases, receivables, payables and invoices, with sign-in through your GestãoClick account.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "GestãoClick",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "flinger",
+      "name": "Flinger",
+      "description": "Your AI builds it. Flinger runs it. Put your website or web app your AI assistant just built online, without leaving the conversation. Ask your assistant to publish your project and Flinger uploads it and returns a live web address. It also checks status and usage, updates apps in place, downloads the latest deployed code, and offers a design guide and review. No signup is needed to try it, and secrets like .env files are never uploaded.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Flinger",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "convoke",
+      "name": "Convoke",
+      "description": "Convoke gives your agent access to an up-to-date biopharma intelligence database of drug development programs, their clinical trials and upcoming catalysts.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Convoke",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "codekagu",
+      "name": "CodeKagu",
+      "description": "CodeKagu is an AI code reviewer. This connector lets developers look up saved GitHub pull request reviews, see which commit was reviewed, and understand findings alongside PR discussions, repository documentation, and team rules. Users sign in to CodeKagu and choose which repositories to share.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "CodeKagu",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "cheapestinindia",
+      "name": "CheapestInIndia",
+      "description": "Shopping search and price tracker for India. Search products across 200+ Indian online stores, see recent price drops, check price history and compare prices. Results appear as product cards with links to the store. Read-only, with no account or sign-in.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "CheapestInIndia",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
+    {
+      "tool": "grokbuild",
+      "kind": "first-party",
+      "id": "boom-pay",
+      "name": "Boom Pay",
+      "description": "Connect Boom, the leasing operating system, to work with your leasing data in plain language. Search leads and properties, track showings and applications, and analyze conversion, listing performance and calls across one property or a whole portfolio.",
+      "source_url": "https://github.com/cursor/plugins",
+      "metadata": {
+        "extra": {
+          "displayName": "Boom Pay",
+          "tags": []
+        }
+      },
+      "first_seen_at": "2026-12-19T04:19:09.709Z",
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
+    },
     {
       "tool": "grokbuild",
       "kind": "third-party",
@@ -982,7 +1290,7 @@
         "extra": {
           "displayName": "Taskaid",
           "tags": [],
-          "stars": 0
+          "stars": 2
         }
       },
       "first_seen_at": "2026-12-12T13:59:22.822Z",
@@ -3332,7 +3640,7 @@
         "extra": {
           "displayName": "NVIDIA BioNeMo Agent Toolkit",
           "tags": [],
-          "stars": 4493
+          "stars": 4523
         }
       },
       "first_seen_at": "2026-12-04T00:11:19.694Z",
@@ -3414,7 +3722,7 @@
         "extra": {
           "displayName": "Jetpost",
           "tags": [],
-          "stars": 0
+          "stars": 1
         }
       },
       "first_seen_at": "2026-12-04T00:11:19.694Z",
@@ -3465,7 +3773,7 @@
         "extra": {
           "displayName": "NVIDIA DOCA",
           "tags": [],
-          "stars": 4493
+          "stars": 4523
         }
       },
       "first_seen_at": "2026-12-02T20:36:20.592Z",
@@ -3515,7 +3823,7 @@
         "extra": {
           "displayName": "NVIDIA TAO",
           "tags": [],
-          "stars": 4493
+          "stars": 4523
         }
       },
       "first_seen_at": "2026-12-01T14:53:20.385Z",
@@ -3532,7 +3840,7 @@
         "extra": {
           "displayName": "NVIDIA FLARE",
           "tags": [],
-          "stars": 4493
+          "stars": 4523
         }
       },
       "first_seen_at": "2026-12-01T14:53:20.385Z",
@@ -3598,7 +3906,7 @@
         "extra": {
           "displayName": "AWS Continuum",
           "tags": [],
-          "stars": 3842
+          "stars": 3845
         }
       },
       "first_seen_at": "2026-11-26T07:19:28.136Z",
@@ -3615,7 +3923,7 @@
         "extra": {
           "displayName": "AWS Context",
           "tags": [],
-          "stars": 3842
+          "stars": 3845
         }
       },
       "first_seen_at": "2026-11-26T07:19:28.136Z",
@@ -3649,7 +3957,7 @@
         "extra": {
           "displayName": "AWS Startup Advisor",
           "tags": [],
-          "stars": 3842
+          "stars": 3845
         }
       },
       "first_seen_at": "2026-11-26T07:19:28.136Z",
@@ -3666,7 +3974,7 @@
         "extra": {
           "displayName": "AWS Agents for DevSecOps",
           "tags": [],
-          "stars": 3842
+          "stars": 3845
         }
       },
       "first_seen_at": "2026-11-26T07:19:28.136Z",
@@ -4061,7 +4369,7 @@
         "extra": {
           "displayName": "ClickHouse Loom",
           "tags": [],
-          "stars": 336
+          "stars": 340
         }
       },
       "first_seen_at": "2026-11-18T06:24:30.517Z",
@@ -4094,7 +4402,7 @@
         "extra": {
           "displayName": "Obsidian",
           "tags": [],
-          "stars": 59187
+          "stars": 59276
         }
       },
       "first_seen_at": "2026-11-18T06:24:30.517Z",
@@ -4192,7 +4500,7 @@
         "extra": {
           "displayName": "Expo",
           "tags": [],
-          "stars": 4420
+          "stars": 4424
         }
       },
       "first_seen_at": "2026-11-17T07:00:17.144Z",
@@ -5171,7 +5479,7 @@
         "extra": {
           "displayName": "Alpaca Trading API",
           "tags": [],
-          "stars": 12
+          "stars": 13
         }
       },
       "first_seen_at": "2026-10-16T03:36:56.179Z",
@@ -5188,7 +5496,7 @@
         "extra": {
           "displayName": "Alpaca Broker API",
           "tags": [],
-          "stars": 12
+          "stars": 13
         }
       },
       "first_seen_at": "2026-10-16T03:36:56.179Z",
@@ -5323,7 +5631,7 @@
         "extra": {
           "displayName": "Motion",
           "tags": [],
-          "stars": 173
+          "stars": 175
         }
       },
       "first_seen_at": "2026-10-13T05:55:46.011Z",
@@ -5340,7 +5648,7 @@
         "extra": {
           "displayName": "21st.dev",
           "tags": [],
-          "stars": 7107
+          "stars": 7121
         }
       },
       "first_seen_at": "2026-10-13T05:55:46.011Z",
@@ -5598,7 +5906,7 @@
           "tags": [
             "context7"
           ],
-          "stars": 66578
+          "stars": 66641
         }
       },
       "first_seen_at": "2026-10-10T04:52:10.341Z",
@@ -5734,7 +6042,7 @@
         "extra": {
           "displayName": "Impeccable",
           "tags": [],
-          "stars": 127839
+          "stars": 128192
         }
       },
       "first_seen_at": "2026-10-09T05:06:29.137Z",
@@ -5802,7 +6110,7 @@
         "extra": {
           "displayName": "Make",
           "tags": [],
-          "stars": 194
+          "stars": 195
         }
       },
       "first_seen_at": "2026-10-08T05:03:24.819Z",
@@ -5836,7 +6144,7 @@
         "extra": {
           "displayName": "GrowthBook",
           "tags": [],
-          "stars": 32
+          "stars": 33
         }
       },
       "first_seen_at": "2026-10-08T05:03:24.819Z",
@@ -6173,7 +6481,7 @@
         "extra": {
           "displayName": "Docker",
           "tags": [],
-          "stars": 687
+          "stars": 688
         }
       },
       "first_seen_at": "2026-10-02T04:36:09.028Z",
@@ -6697,7 +7005,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 65
+          "stars": 66
         }
       },
       "first_seen_at": "2026-09-24T03:40:59.438Z",
@@ -6731,7 +7039,7 @@
         "extra": {
           "displayName": "Refero",
           "tags": [],
-          "stars": 399
+          "stars": 400
         }
       },
       "first_seen_at": "2026-09-24T03:40:59.438Z",
@@ -6799,7 +7107,7 @@
         "extra": {
           "displayName": "ngrok",
           "tags": [],
-          "stars": 26
+          "stars": 27
         }
       },
       "first_seen_at": "2026-09-24T03:40:59.438Z",
@@ -7657,7 +7965,7 @@
         "extra": {
           "displayName": "Pascal",
           "tags": [],
-          "stars": 26298
+          "stars": 26356
         }
       },
       "first_seen_at": "2026-09-13T03:46:31.994Z",
@@ -7675,7 +7983,7 @@
       "metadata": {
         "extra": {
           "category": "monitoring",
-          "stars": 193
+          "stars": 194
         }
       },
       "first_seen_at": "2026-09-12T03:39:07.523Z",
@@ -8153,7 +8461,7 @@
         "extra": {
           "displayName": "postiz",
           "tags": [],
-          "stars": 624
+          "stars": 625
         }
       },
       "first_seen_at": "2026-09-06T03:29:05.969Z",
@@ -8170,7 +8478,7 @@
         "extra": {
           "displayName": "Antom",
           "tags": [],
-          "stars": 569
+          "stars": 571
         }
       },
       "first_seen_at": "2026-09-05T03:28:26.653Z",
@@ -8272,7 +8580,7 @@
         "extra": {
           "displayName": "Aave",
           "tags": [],
-          "stars": 4
+          "stars": 5
         }
       },
       "first_seen_at": "2026-09-04T03:33:46.502Z",
@@ -9153,7 +9461,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 750
+          "stars": 752
         }
       },
       "first_seen_at": "2026-08-25T01:19:50.171Z",
@@ -9204,7 +9512,7 @@
         "extra": {
           "displayName": "Treg",
           "tags": [],
-          "stars": 11049
+          "stars": 11079
         }
       },
       "first_seen_at": "2026-08-25T01:19:50.171Z",
@@ -9221,7 +9529,7 @@
         "extra": {
           "displayName": "Superdesign",
           "tags": [],
-          "stars": 1171
+          "stars": 1174
         }
       },
       "first_seen_at": "2026-08-25T01:19:50.171Z",
@@ -9272,7 +9580,7 @@
         "extra": {
           "displayName": "Chrome Devtools for Agents",
           "tags": [],
-          "stars": 63882
+          "stars": 63939
         }
       },
       "first_seen_at": "2026-08-25T01:19:50.171Z",
@@ -9458,7 +9766,7 @@
         "extra": {
           "displayName": "Dynatrace",
           "tags": [],
-          "stars": 193
+          "stars": 194
         }
       },
       "first_seen_at": "2026-08-15T01:18:34.929Z",
@@ -9510,7 +9818,7 @@
       "metadata": {
         "extra": {
           "category": "design",
-          "stars": 1171
+          "stars": 1174
         }
       },
       "first_seen_at": "2026-08-12T02:03:49.836Z",
@@ -9711,7 +10019,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 1763
+          "stars": 1778
         }
       },
       "first_seen_at": "2026-08-08T01:45:10.492Z",
@@ -9862,7 +10170,7 @@
         "extra": {
           "displayName": "Link",
           "tags": [],
-          "stars": 953
+          "stars": 956
         }
       },
       "first_seen_at": "2026-08-08T01:45:10.492Z",
@@ -9995,7 +10303,7 @@
         "extra": {
           "displayName": "Meta Reality Labs",
           "tags": [],
-          "stars": 314
+          "stars": 315
         }
       },
       "first_seen_at": "2026-08-05T02:39:03.445Z",
@@ -10064,7 +10372,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 5
+          "stars": 7
         }
       },
       "first_seen_at": "2026-08-04T02:41:16.150Z",
@@ -10264,7 +10572,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 351064
+          "stars": 352180
         }
       },
       "first_seen_at": "2026-07-28T02:39:54.208Z",
@@ -10335,7 +10643,7 @@
         "extra": {
           "displayName": "Nvidia Skills",
           "tags": [],
-          "stars": 4493
+          "stars": 4523
         }
       },
       "first_seen_at": "2026-07-24T02:48:10.841Z",
@@ -10369,7 +10677,7 @@
         "extra": {
           "displayName": "React Doctor",
           "tags": [],
-          "stars": 15331
+          "stars": 15334
         }
       },
       "first_seen_at": "2026-07-24T02:48:10.841Z",
@@ -10531,7 +10839,7 @@
       "metadata": {
         "extra": {
           "category": "testing",
-          "stars": 32
+          "stars": 33
         }
       },
       "first_seen_at": "2026-07-22T02:47:23.787Z",
@@ -10549,7 +10857,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 31071
+          "stars": 31149
         }
       },
       "first_seen_at": "2026-07-22T02:47:23.787Z",
@@ -10779,7 +11087,7 @@
         "extra": {
           "displayName": "Mem0",
           "tags": [],
-          "stars": 70653
+          "stars": 70696
         }
       },
       "first_seen_at": "2026-07-17T02:47:05.468Z",
@@ -10798,7 +11106,7 @@
         "extra": {
           "category": "development",
           "author_email": "open-source@confident-ai.com",
-          "stars": 20314
+          "stars": 20331
         }
       },
       "first_seen_at": "2026-07-16T02:44:24.966Z",
@@ -11005,7 +11313,7 @@
         "extra": {
           "displayName": "Canva",
           "tags": [],
-          "stars": 207
+          "stars": 210
         }
       },
       "first_seen_at": "2026-07-02T03:46:53.361Z",
@@ -11221,7 +11529,7 @@
       "metadata": {
         "extra": {
           "category": "design",
-          "stars": 207
+          "stars": 210
         }
       },
       "first_seen_at": "2026-06-27T03:38:15.654Z",
@@ -11257,7 +11565,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 2185
+          "stars": 2194
         }
       },
       "first_seen_at": "2026-06-27T03:38:15.654Z",
@@ -11366,7 +11674,7 @@
       "metadata": {
         "extra": {
           "category": "database",
-          "stars": 442
+          "stars": 443
         }
       },
       "first_seen_at": "2026-06-24T03:47:49.278Z",
@@ -11383,7 +11691,7 @@
         "extra": {
           "displayName": "HyperFrames by HeyGen",
           "tags": [],
-          "stars": 109722
+          "stars": 110213
         }
       },
       "first_seen_at": "2026-06-24T03:47:49.278Z",
@@ -11401,7 +11709,7 @@
       "metadata": {
         "extra": {
           "category": "monitoring",
-          "stars": 359
+          "stars": 363
         }
       },
       "first_seen_at": "2026-06-23T03:45:06.690Z",
@@ -11436,7 +11744,7 @@
         "extra": {
           "displayName": "Databricks",
           "tags": [],
-          "stars": 442
+          "stars": 443
         }
       },
       "first_seen_at": "2026-06-20T03:54:32.974Z",
@@ -11488,7 +11796,7 @@
         "extra": {
           "displayName": "Kraken",
           "tags": [],
-          "stars": 1067
+          "stars": 1086
         }
       },
       "first_seen_at": "2026-06-19T04:40:39.261Z",
@@ -11505,7 +11813,7 @@
         "extra": {
           "displayName": "Microsoft Dataverse",
           "tags": [],
-          "stars": 272
+          "stars": 273
         }
       },
       "first_seen_at": "2026-06-19T04:40:39.261Z",
@@ -11624,7 +11932,7 @@
         "extra": {
           "displayName": "AWS Data Analytics",
           "tags": [],
-          "stars": 3842
+          "stars": 3845
         }
       },
       "first_seen_at": "2026-06-19T04:40:39.261Z",
@@ -11641,7 +11949,7 @@
         "extra": {
           "displayName": "AWS Core",
           "tags": [],
-          "stars": 3842
+          "stars": 3845
         }
       },
       "first_seen_at": "2026-06-19T04:40:39.261Z",
@@ -11658,7 +11966,7 @@
         "extra": {
           "displayName": "AWS Agents",
           "tags": [],
-          "stars": 3842
+          "stars": 3845
         }
       },
       "first_seen_at": "2026-06-19T04:40:39.261Z",
@@ -11710,7 +12018,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3842
+          "stars": 3845
         }
       },
       "first_seen_at": "2026-06-18T04:11:41.692Z",
@@ -12329,7 +12637,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3842
+          "stars": 3845
         }
       },
       "first_seen_at": "2026-06-02T04:11:24.309Z",
@@ -12347,7 +12655,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 4492
+          "stars": 4523
         }
       },
       "first_seen_at": "2026-06-02T04:11:24.309Z",
@@ -12364,7 +12672,7 @@
         "extra": {
           "displayName": "HeyGen",
           "tags": [],
-          "stars": 609
+          "stars": 611
         }
       },
       "first_seen_at": "2026-05-30T03:37:25.474Z",
@@ -12660,7 +12968,7 @@
       "metadata": {
         "extra": {
           "category": "database",
-          "stars": 584
+          "stars": 586
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -12804,7 +13112,7 @@
       "metadata": {
         "extra": {
           "category": "design",
-          "stars": 109721
+          "stars": 110213
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -12858,7 +13166,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3265
+          "stars": 3270
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -12894,7 +13202,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 224
+          "stars": 225
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -12984,7 +13292,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 44
+          "stars": 45
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -13002,7 +13310,7 @@
       "metadata": {
         "extra": {
           "category": "security",
-          "stars": 48
+          "stars": 49
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -13019,7 +13327,7 @@
         "extra": {
           "displayName": "Modern Web Guidance",
           "tags": [],
-          "stars": 31071
+          "stars": 31149
         }
       },
       "first_seen_at": "2026-05-20T03:47:26.253Z",
@@ -13248,7 +13556,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3842
+          "stars": 3845
         }
       },
       "first_seen_at": "2026-05-08T03:22:20.638Z",
@@ -13266,7 +13574,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3842
+          "stars": 3845
         }
       },
       "first_seen_at": "2026-05-08T03:22:20.638Z",
@@ -13284,7 +13592,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 3842
+          "stars": 3845
         }
       },
       "first_seen_at": "2026-05-08T03:22:20.638Z",
@@ -13374,7 +13682,7 @@
       "metadata": {
         "extra": {
           "category": "database",
-          "stars": 273
+          "stars": 274
         }
       },
       "first_seen_at": "2026-05-08T03:22:20.638Z",
@@ -13505,7 +13813,7 @@
       "kind": "third-party",
       "id": "twilio-developer-kit",
       "name": "Twilio",
-      "description": "Build on Twilio from Cursor. Send SMS, WhatsApp, RCS and Twilio Email, make and receive calls, build voice AI agents, verify users with OTP, and get through A2P 10DLC and toll-free registration. Includes Twilio's skills and the Twilio docs MCP server.",
+      "description": "Build transactional email with Twilio Email. Send SMS, MMS, RCS and WhatsApp messages, make voice calls and verify users with one-time codes. Use the included skills and API guides to track delivery or migrate from SendGrid.",
       "source_url": "https://github.com/twilio/ai",
       "metadata": {
         "extra": {
@@ -13517,7 +13825,7 @@
         }
       },
       "first_seen_at": "2026-05-07T03:25:45.094Z",
-      "last_updated_at": "2026-12-15T18:48:16.456Z"
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
     },
     {
       "tool": "grokbuild",
@@ -13565,7 +13873,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 1763
+          "stars": 1778
         }
       },
       "first_seen_at": "2026-05-02T02:53:31.805Z",
@@ -13583,7 +13891,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 10642
+          "stars": 10650
         }
       },
       "first_seen_at": "2026-05-02T02:53:31.805Z",
@@ -14061,7 +14369,7 @@
       "metadata": {
         "extra": {
           "category": "deployment",
-          "stars": 1717
+          "stars": 1720
         }
       },
       "first_seen_at": "2026-04-24T02:51:10.331Z",
@@ -14097,7 +14405,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 5346
+          "stars": 5349
         }
       },
       "first_seen_at": "2026-04-24T02:51:10.331Z",
@@ -14115,7 +14423,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 598
+          "stars": 600
         }
       },
       "first_seen_at": "2026-04-24T02:51:10.331Z",
@@ -14225,7 +14533,7 @@
           "tags": [
             "gsap"
           ],
-          "stars": 20091
+          "stars": 20139
         }
       },
       "first_seen_at": "2026-04-23T02:49:50.987Z",
@@ -14383,7 +14691,7 @@
         "extra": {
           "displayName": "shadcn/ui",
           "tags": [],
-          "stars": 130913
+          "stars": 130988
         }
       },
       "first_seen_at": "2026-04-21T16:31:24.516Z",
@@ -14419,7 +14727,7 @@
         "extra": {
           "displayName": "Azure",
           "tags": [],
-          "stars": 1717
+          "stars": 1720
         }
       },
       "first_seen_at": "2026-04-21T16:31:24.516Z",
@@ -14541,7 +14849,7 @@
         "extra": {
           "displayName": "Resend",
           "tags": [],
-          "stars": 224
+          "stars": 225
         }
       },
       "first_seen_at": "2026-04-15T16:27:50.478Z",
@@ -14576,7 +14884,7 @@
       "metadata": {
         "extra": {
           "category": "database",
-          "stars": 272
+          "stars": 273
         }
       },
       "first_seen_at": "2026-04-15T02:44:23.401Z",
@@ -14631,7 +14939,7 @@
           "tags": [
             "workos"
           ],
-          "stars": 48
+          "stars": 49
         }
       },
       "first_seen_at": "2026-04-15T02:44:23.401Z",
@@ -14754,7 +15062,7 @@
       "metadata": {
         "extra": {
           "category": "deployment",
-          "stars": 3730
+          "stars": 3739
         }
       },
       "first_seen_at": "2026-04-11T02:30:29.084Z",
@@ -14975,7 +15283,7 @@
       "metadata": {
         "extra": {
           "category": "productivity",
-          "stars": 1220
+          "stars": 1221
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -14992,7 +15300,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 6368
+          "stars": 6370
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -15042,7 +15350,7 @@
       "source_url": "https://github.com/brightdata/skills",
       "metadata": {
         "extra": {
-          "stars": 274
+          "stars": 275
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -15078,7 +15386,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 63882
+          "stars": 63938
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -15387,7 +15695,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 4420
+          "stars": 4424
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -15469,7 +15777,7 @@
       "metadata": {
         "extra": {
           "category": "design",
-          "stars": 2642
+          "stars": 2644
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -15587,7 +15895,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 451
+          "stars": 453
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -15622,7 +15930,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 11528
+          "stars": 11530
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -15894,7 +16202,7 @@
       "metadata": {
         "extra": {
           "category": "database",
-          "stars": 127
+          "stars": 128
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -16113,7 +16421,7 @@
       "source_url": "https://github.com/gitroomhq/postiz-agent",
       "metadata": {
         "extra": {
-          "stars": 624
+          "stars": 625
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -16249,7 +16557,7 @@
       "source_url": "https://github.com/Digital-Process-Tools/claude-remember",
       "metadata": {
         "extra": {
-          "stars": 228
+          "stars": 229
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -16472,7 +16780,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 2140
+          "stars": 2143
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -16505,7 +16813,7 @@
       "metadata": {
         "extra": {
           "category": "database",
-          "stars": 74
+          "stars": 75
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -16522,7 +16830,7 @@
       "metadata": {
         "extra": {
           "category": "development",
-          "stars": 339895
+          "stars": 340510
         }
       },
       "first_seen_at": "2026-04-10T16:53:16.860Z",
@@ -16880,7 +17188,7 @@
           "tags": [
             "dbt"
           ],
-          "stars": 794
+          "stars": 796
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -16937,7 +17245,7 @@
           "tags": [
             "firebase"
           ],
-          "stars": 550
+          "stars": 551
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17388,7 +17696,7 @@
           "tags": [
             "webflow"
           ],
-          "stars": 139
+          "stars": 140
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17462,7 +17770,7 @@
         "extra": {
           "displayName": "tldraw",
           "tags": [],
-          "stars": 51890
+          "stars": 51897
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17528,7 +17836,7 @@
       "kind": "third-party",
       "id": "zapier",
       "name": "Zapier",
-      "description": "Automate workflows across 10,000+ apps. Run one-off actions or build automations with triggers and actions for Facebook Lead Ads, Typeform, LinkedIn, Instagram, YouTube, Google Ads, Telegram, webhooks.",
+      "description": "Automate workflows across 10,000+ apps. Run one-off actions or build automations with triggers and actions for Facebook Lead Ads, Typeform, LinkedIn, Instagram, YouTube, Google Ads, Telegram, webhooks. Tool calls are free until Jan 5, 2027.",
       "source_url": "https://github.com/zapier/zapier-mcp",
       "metadata": {
         "extra": {
@@ -17540,7 +17848,7 @@
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
-      "last_updated_at": "2026-12-11T14:02:16.176Z"
+      "last_updated_at": "2026-12-19T04:19:09.709Z"
     },
     {
       "tool": "grokbuild",
@@ -17629,7 +17937,7 @@
           "tags": [
             "langfuse"
           ],
-          "stars": 359
+          "stars": 363
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17668,7 +17976,7 @@
             "hugging",
             "huggingface"
           ],
-          "stars": 11528
+          "stars": 11530
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17766,7 +18074,7 @@
             "confluence",
             "loom"
           ],
-          "stars": 1220
+          "stars": 1221
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17856,7 +18164,7 @@
           "tags": [
             "superpowers"
           ],
-          "stars": 339897
+          "stars": 340511
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17873,7 +18181,7 @@
         "extra": {
           "displayName": "Compound Engineering",
           "tags": [],
-          "stars": 26492
+          "stars": 26506
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17944,7 +18252,7 @@
           "tags": [
             "neon"
           ],
-          "stars": 127
+          "stars": 128
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17963,7 +18271,7 @@
           "tags": [
             "figma"
           ],
-          "stars": 2642
+          "stars": 2644
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -17982,7 +18290,7 @@
           "tags": [
             "supabase"
           ],
-          "stars": 74
+          "stars": 75
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -18133,7 +18441,7 @@
           "tags": [
             "stripe"
           ],
-          "stars": 2140
+          "stars": 2143
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -18152,7 +18460,7 @@
           "tags": [
             "cloudflare"
           ],
-          "stars": 3730
+          "stars": 3739
         }
       },
       "first_seen_at": "2026-04-10T16:23:15.365Z",
@@ -18217,17 +18525,17 @@
     }
   ],
   "stats": {
-    "total": 1068,
+    "total": 1087,
     "by_tool": {
-      "grokbuild": 752,
+      "grokbuild": 771,
       "claude-code": 316
     },
     "by_kind": {
-      "third-party": 718,
-      "first-party": 350
+      "third-party": 722,
+      "first-party": 365
     },
     "latest_first_seen_at_by_tool": {
-      "grokbuild": "2026-12-18T04:25:32.747Z",
+      "grokbuild": "2026-12-19T04:19:09.709Z",
       "claude-code": "2026-11-14T05:26:11.194Z"
     }
   }
